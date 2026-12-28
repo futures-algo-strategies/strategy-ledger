@@ -97,7 +97,7 @@ kbd{font:500 .72rem var(--mono);border:1px solid var(--line);border-bottom-width
 .ov td{vertical-align:top;font-variant-numeric:tabular-nums}.ov td:first-child{min-width:190px}
 .home + .home{margin-top:2px}
 .ov code{font:.86em var(--mono);background:var(--line2);padding:1px 5px;border-radius:4px}
-.ov a{color:var(--accent)}
+.ov a{color:var(--accent)}.guide{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,225px),1fr));gap:12px;margin:.9em 0 1em}.guide button{display:flex;flex-direction:column;gap:3px;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--fg);padding:14px 16px;cursor:pointer;font-family:var(--sans);min-width:0}.guide button:hover,.guide button:focus-visible{border-color:var(--accent)}.guide b{font-size:1rem;color:var(--accent)}.guide small{font-size:.78rem;color:var(--mut)}.guide span{font-size:.88rem;line-height:1.45;margin-top:4px}.gjump{font:.88rem/1.7 var(--sans);color:var(--mut)}.gjump button{border:0;background:none;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer}
 .zp ol li,.zp ul li{margin:.45em 0}.zp > .cv{margin:22px 0 28px}.devs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;margin:.8em 0 1.6em}.dev{border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}.dev h3{margin:0;font-size:1rem;line-height:1.35}.dev .dm{margin:.2em 0 .7em;color:var(--mut);font-size:.85rem}.dev dl{margin:0}.dev .kpis,.gfig .kpis{grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0 4px;gap:6px}.dev .kpi{padding:7px 8px}.dev .kpi .v{font-size:.95rem}.dev .kpi .l{font-size:.6rem;letter-spacing:.04em}.dev .curve{margin:0}.dev svg.cv,.gfig svg.cv{margin:0}.gfig{max-width:560px;margin:0 0 18px}.meter{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:0 0 14px;font:.84rem/1.4 var(--sans);color:var(--mut)}.meter i{display:block;width:30px;height:8px;border-radius:3px;background:var(--line)}.meter i.on{background:var(--bar)}.meter span{margin-left:8px}.gb{margin-top:26px}.gb h3{font:600 .95rem/1.4 var(--sans);margin:0}.rcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px;margin:14px 0 8px}.rc{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:4px;min-width:0;font-family:var(--sans)}.rc:hover{border-color:var(--accent)}.rc:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.rc .nm{font-weight:600;font-size:.9rem;line-height:1.35}.rc .mk{font-size:.76rem;color:var(--mut)}.rc svg.cv.sp{width:100%;height:auto;margin:6px 0 4px}.rc small,.rs small{display:block;font-size:.76rem;line-height:1.45;color:var(--mut);font-variant-numeric:tabular-nums}.rc b,.rs b{font-weight:600;color:var(--fg)}.rc b.up,.rs b.up{color:var(--ch-up)}.rc b.dn,.rs b.dn{color:var(--ch-dn)}.rc .tx{font-size:.82rem;line-height:1.45;color:var(--mut);margin-top:4px}.still em .ic{color:var(--accent);margin-right:3px}.still em{font-style:normal;font-size:.72rem;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 9px;white-space:nowrap;align-self:flex-start}.rs{display:flex;gap:12px;align-items:center;min-width:270px}.rs svg.cv.sp{width:110px;height:auto}.rs > div{min-width:0}
 .still .rl{border:0;background:none;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}.still .rl:hover{color:var(--accent);text-decoration-color:currentColor}.dev dt{color:var(--mut);font-size:.8rem;margin-top:.6em}.dev dd{margin:.1em 0 0;font-size:.92rem;line-height:1.45}.dev .dl{border:0;background:none;padding:0;margin-top:.8em;color:var(--accent);font:600 .85rem/1.4 var(--sans);text-align:left;cursor:pointer;text-decoration:underline}
 .ov .tw{overflow-x:auto}.ov table{border-collapse:collapse;font-size:.9rem;margin:.6em 0}
@@ -223,13 +223,13 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <template id="overview"><h1>Strategy Ledger: 470 trading ideas, tested and ranked</h1><p>Last updated in December 2026.</p>
 <p>I have been building and testing trading strategies since 2021. Until 2025 I wrote all the code by hand; since then I have worked with AI coding assistants. I also built and maintain <a href="https://www.zenbotscanner.com/" target="_blank" rel="noopener">ZenBot Stock Scanner</a>, a real-time stock scanner for day and swing traders.</p>
 <p>The ideas here are intraday and daily, mostly on US index futures (NQ, ES and their micros) and index ETFs. This repository ranks 470 of them from 5 (strong) to 0 (dead), using tests recorded in 2026. 324 rejected ideas have a full entry with the idea, the test, the result and the reason. The rest have a short summary without their rules. Nothing here is advice.</p>
-<p>New here? &quot;Ranking&quot; in the menu lists every idea from strong to dead. &quot;What survived&quot; compares back-tests with forward results. To check your own trade list, see &quot;Check your own trades&quot; below.</p>
-<h2>Why the 324 full entries were closed</h2>
+<h2>What is in here</h2><div class="guide"><button data-id="ranking"><b>Ranking</b><small>470 ideas</small><span>Every idea, from strong to dead. The best place to start.</span></button><button data-id="survived"><b>What survived</b><small>Back-test against forward</small><span>The rules that passed or came close, and how they did afterwards.</span></button><button data-id="needs-development"><b>Needs development</b><small>11 ideas</small><span>Promising but not proven, with what would settle each one.</span></button><button data-id="L0001"><b>Full entries</b><small>324 rejected ideas</small><span>The idea, the test, the result and why it was closed. Step through with Next, or pick from the list.</span></button><button data-id="zones"><b>Price zones</b><small>How they are built</small><span>What a zone means in this ledger and how it is drawn.</span></button><button data-jump="check-your-own-trades"><b>Check your own trades</b><small>Free script</small><span>Looks for common back-test mistakes in your own trade list.</span></button></div><p class="gjump">Further down this page: <button data-jump="how-ideas-were-tested">How ideas were tested</button>, <button data-jump="five-lessons">Five lessons</button>, <button data-jump="reading-an-entry">Reading an entry</button>, <button data-jump="caveats">Caveats</button>, <button data-jump="build-on-this">Build on this</button></p>
+<h2 id="why-the-324-full-entries-were-closed">Why the 324 full entries were closed</h2>
 <!--BARS-->
 <p>16 of the 324 are retractions: results that first passed and were withdrawn after a flaw was found.</p>
 <!--FAMS-->
 <!--KINDS-->
-<h2>How ideas were tested</h2>
+<h2 id="how-ideas-were-tested">How ideas were tested</h2>
 <ul>
 <li><b>The test is written down first.</b> The rule, the data, the costs and the pass bar are fixed in the script&#x27;s header, and the file is hashed before the first run. A rule is never changed after its result is seen; a change is a new test.</li>
 <li><b>The pass bar.</b> A multi-year mean above zero by at least two standard errors, and the most recent years not negative. A new rule needs a t-statistic of about 2.5.</li>
@@ -238,7 +238,7 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <li><b>A tick replay engine is the arbiter.</b> Quick bar simulations of stops, targets and trailing exits flatter almost everything; a result counts when the replay engine agrees.</li>
 <li><b>Forward before money.</b> A rule that passes is frozen and followed on a simulated account before any verdict.</li>
 </ul>
-<h2>Five lessons</h2>
+<h2 id="five-lessons">Five lessons</h2>
 <ul>
 <li><b>Quick simulations flatter everything.</b> Bar-level studies of exits kept showing gains that vanished on tick replay.</li>
 <li><b>Bugs look like edges.</b> The best-looking results were the first place to look for a bug. Six common ones are reproduced on made-up data in <code>demos/</code>.</li>
@@ -247,7 +247,7 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <li><b>What survives is dull and was written down first.</b></li>
 </ul>
 <p>Examples: lesson 2: L0152, L0076, L0060; lesson 3: L0081; lesson 4: L0276, L0275.</p>
-<h2>Reading an entry</h2>
+<h2 id="reading-an-entry">Reading an entry</h2>
 <p>Each entry has an id, a name, a family, a kind (entry, gate, exit, study, sizing, market, model), the instruments and timeframe, a status (closed or retracted), the reason it was closed, and four short texts: idea, test, result, verdict. Dates are the month of the last work on the idea.</p>
 <p>Units: futures results are dollars per contract per trade after commission (NQ is $20 a point, MNQ $2 a point), or R, the result as a multiple of the stop. t is the t-statistic.</p>
 <p>As-reported columns: <code>test_method</code> says how the idea was tested where the notes say so (replay engine, bar or data study, early quick simulation, or not stated). <code>reported_trades</code> and <code>reported_win_pct</code> are copied from the result text and are filled only where that text gives exactly one such figure. They are blank for most entries, they mean different things in different entries (a full back-test in one, a forward sample in another), and none of them was re-computed for this edition. Read the result text before using them.</p>
@@ -255,7 +255,7 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <p>Charts: 232 entries carry a small chart of the setup with the entry, the exit where the idea states one, and the levels marked. Every chart is a drawn schematic of how the setup is meant to work, not market data and not a real trade. Hollow candles closed up and solid candles closed down. The tested result is printed in the corner.</p>
 <p>Strategies still in use: they appear in the ranking by general name with a short summary, and tests that would say much about them are left out.</p>
 <p>Files: <code>index.html</code> is a browsable viewer of everything here; <code>RANKING.md</code> and <code>ranking.csv</code> hold the ranking; <code>summaries.md</code> holds the short notes on ideas without a full entry; <code>needs-development.md</code> lists promising ideas that are not proven, with what would settle each; <code>zones.md</code> explains what a price zone is here and how it is built; <code>what-survived.md</code> compares back-test and forward results; <code>ledger.csv</code> and <code>ledger/</code> hold the full entries; <code>engine-cards.csv</code> holds the replay stats; <code>charts/</code> holds the chart images; <code>checker/</code>, <code>demos/</code> and <code>examples/</code> hold the code.</p>
-<h2>Caveats</h2>
+<h2 id="caveats">Caveats</h2>
 <ul>
 <li><b>Entries were extracted from research notes by AI reading agents</b> and spot-checked. Not every entry was re-read against its source.</li>
 <li><b>30 entries date from May to July 2026</b> and were scored with quick Python simulations that were never re-checked in the replay engine. They are flagged <code>early_quick_sim</code> and are weaker evidence.</li>
@@ -264,20 +264,20 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <li><b>Closed means it failed this test.</b> It does not mean the idea can never work in another form, market or period.</li>
 <li><b>Where an entry tests a published method</b>, the result is for the method as implemented here. A failed replication is not proof that the original is wrong.</li>
 </ul>
-<h2>What is left out</h2>
+<h2 id="what-is-left-out">What is left out</h2>
 <p>The rules still being followed, and leads that are not settled, are named in general terms with their level and no rules or settings. The &quot;Needs development&quot; page adds what is missing for some of them. Not listed at all: prediction-market work, studies of my own discretionary trading, tests of specific commercial products, ideas whose testing was never finished, and rejected tests that would describe a rule still in use. Their absence does not mean nothing worked.</p>
-<h2>Check your own trades</h2>
+<h2 id="check-your-own-trades">Check your own trades</h2>
 <p>    pip install numpy pandas     python checker/check_trades.py trades.csv --cost 1.5 --bars bars.csv --tried 40</p>
 <p><code>trades.csv</code> needs <code>entry_time, exit_time, side, entry_price, exit_price</code>. <code>bars.csv</code> needs <code>time, close</code> and is only used for the random-entry test. <code>--cost</code> is one round trip in price points. <code>--tried</code> is how many versions you tested before keeping this one.</p>
 <div class=tw><table><tr><th>Check</th><th>Question</th></tr><tr><td>Costs</td><td>Does it survive your cost, and twice your cost?</td></tr><tr><td>Luck</td><td>Is t high enough for the number of versions you tried? Trades on one day count as one draw.</td></tr><tr><td>Periods</td><td>Does it work in both halves and in most years?</td></tr><tr><td>Big days</td><td>Is anything left without the ten best days?</td></tr><tr><td>Random entries</td><td>Do the same trades on random days, at the same time of day, do as well?</td></tr><tr><td>Price check</td><td>Are your fills better than the market price at that moment?</td></tr></table></div>
 <p>To try it without data: <code>python checker/make_sample.py</code> writes a trade list with no edge, one with a planted edge, and bars for both. Tests: <code>python checker/test_check_trades.py</code>.</p>
 <p>A clean report is not proof. The tool sees only the trades you give it. It cannot see a rule that was changed after its result was known. Freeze the rule and test it on new data.</p>
-<h2>Six bugs that look like an edge</h2>
+<h2 id="six-bugs-that-look-like-an-edge">Six bugs that look like an edge</h2>
 <p>Each program runs the same rule twice, with the bug and without it, on prices that have no edge.</p>
 <div class=tw><table><tr><th>Program</th><th>The bug</th></tr><tr><td><code>demos/demo1_session_open_lookahead.py</code></td><td>Using today&#x27;s open before the market has opened</td></tr><tr><td><code>demos/demo2_bar_join_wrong_side.py</code></td><td>Reading a longer bar before it has closed</td></tr><tr><td><code>demos/demo3_stop_filled_through_a_gap.py</code></td><td>Filling every stop exactly at the stop price</td></tr><tr><td><code>demos/demo4_limit_order_fills_too_easily.py</code></td><td>Counting a limit order as filled when its price is only touched</td></tr><tr><td><code>demos/demo5_futures_roll_jump.py</code></td><td>Earning the price jump between two futures contracts</td></tr><tr><td><code>demos/demo6_best_of_many.py</code></td><td>Reporting the best of many tries</td></tr></table></div>
-<h2>A worked example</h2>
+<h2 id="a-worked-example">A worked example</h2>
 <p><code>examples/first_day_of_month.py</code> takes a well-known published idea, buying stocks for the first trading day of the month, from a price file to a verdict. On SPY from 1993 to 2015 it passes: +0.23 % a trade after costs, t 2.9, better than 99 % of random entries. From 2016 to 2026 it made +0.13 %, t 1.5, better than 82 % of random entries, and nothing is left without its ten best days. An idea can be real in the years it was found in and still not be worth trading now. Bring your own daily file to repeat it.</p>
-<h2>Build on this</h2>
+<h2 id="build-on-this">Build on this</h2>
 <p>Please do. Clone or fork the repository, take a promising idea further, or use a closed one as the starting point for your own strategy. The licence allows it, also commercially, with credit.</p>
 <p>If you test something, share what you found, good or bad: <a href="https://github.com/futures-algo-strategies/strategy-ledger/issues" target="_blank" rel="noopener">open an issue</a>. Useful things to include:</p>
 <ul>
@@ -288,7 +288,7 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <li>anything you changed from the version described here</li>
 </ul>
 <p>Questions about an idea, and entries you think were closed unfairly, are welcome there too. Fixes to the code in <code>checker/</code>, <code>demos/</code> and <code>examples/</code> can come as a pull request.</p>
-<h2>Licence</h2>
+<h2 id="licence">Licence</h2>
 <p>Code in <code>checker/</code>, <code>demos/</code> and <code>examples/</code>: MIT. Text, data and charts: CC BY 4.0, credit &quot;Strategy Ledger&quot; with a link to this repository. Full terms are in <code>LICENSE</code>.</p></template>
 <template id="survived"><h1>What survived, and how it did forward</h1>
 <p>The ledger lists what failed. This page covers the other side: the rules that passed their tests or came close, and what happened when they were followed forward on a simulated account. It is here because a list of failures alone would give a false picture, and because the forward record is the most useful part of the whole project.</p>

@@ -6,7 +6,17 @@ I have been building and testing trading strategies since 2021. Until 2025 I wro
 
 The ideas here are intraday and daily, mostly on US index futures (NQ, ES and their micros) and index ETFs. This repository ranks 470 of them from 5 (strong) to 0 (dead), using tests recorded in 2026. 324 rejected ideas have a full entry with the idea, the test, the result and the reason. The rest have a short summary without their rules. Nothing here is advice.
 
-Start here: [`RANKING.md`](RANKING.md) lists every idea and its level. For charts, filters and profit curves, open the [live viewer](https://futures-algo-strategies.github.io/strategy-ledger/). To use it offline, press Code, then Download ZIP, unpack it and open [`index.html`](index.html) in a browser. To check your own trade list, see "Check your own trades" below.
+## What is in here
+
+For charts, filters and profit curves, open the [live viewer](https://futures-algo-strategies.github.io/strategy-ledger/). To use it offline, press Code, then Download ZIP, unpack it and open [`index.html`](index.html) in a browser. The same content as files:
+
+- [`RANKING.md`](RANKING.md): all 470 ideas, from strong to dead. The best place to start.
+- [`what-survived.md`](what-survived.md): the rules that passed or came close, and how they did when followed forward.
+- [`needs-development.md`](needs-development.md): promising ideas that are not proven, with what would settle each.
+- [`ledger/`](ledger/): the 324 full entries for rejected ideas, by family.
+- [`summaries.md`](summaries.md): short notes on the ideas without a full entry.
+- [`zones.md`](zones.md): what a price zone is here and how it is built.
+- [`checker/`](checker/): a script that looks for common back-test mistakes in your own trade list.
 
 ## Why the 324 full entries were closed
 
