@@ -2,7 +2,9 @@
 
 Last updated in December 2026.
 
-I have been building and testing trading strategies since 2021. Until 2025 I wrote all the code by hand; since then I have worked with AI coding assistants. I also built and maintain [ZenBot Stock Scanner](https://www.zenbotscanner.com/), a real-time stock scanner for day and swing traders. The ideas here are intraday and daily, mostly on US index futures (NQ, ES and their micros) and index ETFs. This repository ranks 470 of them from 5 (strong) to 0 (dead), using tests recorded in 2026. 324 rejected ideas have a full entry with the idea, the test, the result and the reason. The rest have a short summary without their rules. Nothing here is advice.
+I have been building and testing trading strategies since 2021. Until 2025 I wrote all the code by hand; since then I have worked with AI coding assistants. I also built and maintain [ZenBot Stock Scanner](https://www.zenbotscanner.com/), a real-time stock scanner for day and swing traders.
+
+The ideas here are intraday and daily, mostly on US index futures (NQ, ES and their micros) and index ETFs. This repository ranks 470 of them from 5 (strong) to 0 (dead), using tests recorded in 2026. 324 rejected ideas have a full entry with the idea, the test, the result and the reason. The rest have a short summary without their rules. Nothing here is advice.
 
 Start here: [`RANKING.md`](RANKING.md) lists every idea and its level. For charts, filters and profit curves, open the [live viewer](https://futures-algo-strategies.github.io/strategy-ledger/). To use it offline, press Code, then Download ZIP, unpack it and open [`index.html`](index.html) in a browser. To check your own trade list, see "Check your own trades" below.
 
