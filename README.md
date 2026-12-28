@@ -133,6 +133,20 @@ Each program runs the same rule twice, with the bug and without it, on prices th
 
 [`examples/first_day_of_month.py`](examples/first_day_of_month.py) takes a well-known published idea, buying stocks for the first trading day of the month, from a price file to a verdict. On SPY from 1993 to 2015 it passes: +0.23 % a trade after costs, t 2.9, better than 99 % of random entries. From 2016 to 2026 it made +0.13 %, t 1.5, better than 82 % of random entries, and nothing is left without its ten best days. An idea can be real in the years it was found in and still not be worth trading now. Bring your own daily file to repeat it.
 
+## Build on this
+
+Please do. Clone or fork the repository, take a promising idea further, or use a closed one as the starting point for your own strategy. The licence allows it, also commercially, with credit.
+
+If you test something, share what you found, good or bad: [open an issue](https://github.com/futures-algo-strategies/strategy-ledger/issues). Useful things to include:
+
+- the id of the idea (for example L0008 or R005)
+- the market, the bar size and the dates you tested
+- the costs you used
+- the number of trades and the average result per trade
+- anything you changed from the version described here
+
+Questions about an idea, and entries you think were closed unfairly, are welcome there too. Fixes to the code in [`checker/`](checker/), [`demos/`](demos/) and [`examples/`](examples/) can come as a pull request.
+
 ## Licence
 
 Code in [`checker/`](checker/), [`demos/`](demos/) and [`examples/`](examples/): MIT. Text, data and charts: CC BY 4.0, credit "Strategy Ledger" with a link to this repository. Full terms are in `LICENSE`.

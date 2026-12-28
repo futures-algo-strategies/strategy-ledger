@@ -277,6 +277,17 @@ svg.cv.neg .cl{stroke:var(--ch-dn)}svg.cv.neg .cd{fill:var(--ch-dn)}svg.cv.sp{di
 <div class=tw><table><tr><th>Program</th><th>The bug</th></tr><tr><td><code>demos/demo1_session_open_lookahead.py</code></td><td>Using today&#x27;s open before the market has opened</td></tr><tr><td><code>demos/demo2_bar_join_wrong_side.py</code></td><td>Reading a longer bar before it has closed</td></tr><tr><td><code>demos/demo3_stop_filled_through_a_gap.py</code></td><td>Filling every stop exactly at the stop price</td></tr><tr><td><code>demos/demo4_limit_order_fills_too_easily.py</code></td><td>Counting a limit order as filled when its price is only touched</td></tr><tr><td><code>demos/demo5_futures_roll_jump.py</code></td><td>Earning the price jump between two futures contracts</td></tr><tr><td><code>demos/demo6_best_of_many.py</code></td><td>Reporting the best of many tries</td></tr></table></div>
 <h2>A worked example</h2>
 <p><code>examples/first_day_of_month.py</code> takes a well-known published idea, buying stocks for the first trading day of the month, from a price file to a verdict. On SPY from 1993 to 2015 it passes: +0.23 % a trade after costs, t 2.9, better than 99 % of random entries. From 2016 to 2026 it made +0.13 %, t 1.5, better than 82 % of random entries, and nothing is left without its ten best days. An idea can be real in the years it was found in and still not be worth trading now. Bring your own daily file to repeat it.</p>
+<h2>Build on this</h2>
+<p>Please do. Clone or fork the repository, take a promising idea further, or use a closed one as the starting point for your own strategy. The licence allows it, also commercially, with credit.</p>
+<p>If you test something, share what you found, good or bad: <a href="https://github.com/futures-algo-strategies/strategy-ledger/issues" target="_blank" rel="noopener">open an issue</a>. Useful things to include:</p>
+<ul>
+<li>the id of the idea (for example L0008 or R005)</li>
+<li>the market, the bar size and the dates you tested</li>
+<li>the costs you used</li>
+<li>the number of trades and the average result per trade</li>
+<li>anything you changed from the version described here</li>
+</ul>
+<p>Questions about an idea, and entries you think were closed unfairly, are welcome there too. Fixes to the code in <code>checker/</code>, <code>demos/</code> and <code>examples/</code> can come as a pull request.</p>
 <h2>Licence</h2>
 <p>Code in <code>checker/</code>, <code>demos/</code> and <code>examples/</code>: MIT. Text, data and charts: CC BY 4.0, credit &quot;Strategy Ledger&quot; with a link to this repository. Full terms are in <code>LICENSE</code>.</p></template>
 <template id="survived"><h1>What survived, and how it did forward</h1>
