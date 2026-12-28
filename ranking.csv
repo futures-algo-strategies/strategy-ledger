@@ -1,0 +1,471 @@
+level,name,market,entry,why,data
+5,Midday flow day-hold,"NQ, ES",R001,,curve
+5,Channel breakout with a prior-day filter,"NQ, ES",R002,,curve
+4,Channel breakout gated by a slower volume oscillator,"NQ, ES",R003,,curve
+4,Short after a long one-sided stretch in a volume oscillator,NQ,R004,,curve
+4,Month-end calendar effect in bonds,TLT,R005,,
+4,Daily dip buying on index ETFs,"QQQ, SPY",R006,,
+4,Noise-band intraday momentum,NQ,R007,,curve
+4,Fair-value-gap retrace,NQ,R008,,curve
+4,Moving-average cross trend rule,NQ,R009,,curve
+4,Volume-oscillator trend rule,NQ,R010,,curve
+4,Stacked averages with a second-market filter,NQ,R011,,curve
+3,Morning flow fade,NQ,R012,,curve
+3,Morning flow fade with a skip rule,NQ,R013,,curve
+3,"Tight-range failed breakout, short side",NQ,R014,,curve
+3,Second entry on a flow day-hold,QQQ,R015,,
+3,Index hold with an intraday lean,QQQ,R016,,
+3,Trend rules only in one daily market state,NQ,R017,,
+3,Earlier flow reading on news days,"NQ, ES",R018,,curve
+3,Delayed channel-breakout entry,NQ,R019,,curve
+3,"Hourly channel fade, long only",NQ,R020,,curve
+3,Leveraged index fund after a deep pullback,S&P,R021,,
+3,"Several lower closes in a row, daily swing long","NQ, QQQ",R022,,curve
+3,Pre-open range break that fails,NQ,R023,,curve
+3,Join after a very stretched close,NQ,R024,,
+3,Volatility-band break with an extreme oscillator,NQ,R025,,curve
+3,"Volume-oscillator trend rule, slower bars",NQ,R026,,curve
+3,Slow trend on commodity funds,Commodity funds,R027,,
+3,Selling short-dated index puts after an up morning,SPY options,R028,,curve
+3,Trend rule on a leveraged index fund,TQQQ,R029,,curve
+3,Expiration-day short,QQQ,R030,,curve
+2,Oscillator dip in an up-trend,"YM, RTY",R031,,curve
+2,Gap retest short,NQ,R032,,
+2,Fast-snap rule,NQ,R033,,curve
+2,Larry Williams volatility breakout,NQ,R034,,curve
+2,Regression-channel fade,NQ,R035,,curve
+2,Join a band stretch,NQ,R036,,
+2,Joins where several levels line up,NQ,R037,,
+2,RSI divergence rule,NQ,R038,,curve
+2,Failed-breakout rule,NQ,R039,,curve
+2,Stacked-averages trend rule,"NQ, ES",R040,,curve
+2,Bandy daily mean-reversion swing rules,"SPY, NQ",L0297,one market regime only,example chart
+2,Flow signals traded with same-day options,"QQQ, SPY, XSP, SPX, IWM",R041,,
+2,Target kept in front of an average,"MNQ, NQ",R042,,
+2,One index against another's opening move,"NQ, YM, MNQ",R043,,
+2,Oscillator already extreme at entry,NQ,R044,,
+2,Fade a big bar at a far stretch,"NQ, ES, YM, RTY",R045,,
+2,Skip days that look slow by mid-morning,"NQ, ES",R046,,
+2,Fade after a quiet stretch,"MNQ, NQ",R047,,
+2,Larger size on days forecast to be wild,"NQ, ES",R048,,
+2,Stretch as a size dial on a trend rule,NQ,R049,,curve
+2,Join a band stretch in gold,"GC, CL",R050,,
+2,Trend rule only at a moderate stretch,NQ,R051,,
+2,Skip trades in very high volatility,NQ,R052,,
+2,Filter for a quiet prior day,NQ,R053,,
+2,Sizing a flow day-hold by conditions at entry,"NQ, ES",R054,,
+2,Intraday signals traded as same-day option buys,SPY,R055,,
+2,Resting at the bid or ask for a few seconds,"NQ, ES",R056,,
+2,Entries only while a slower trend trade is open,"NQ, ES",R057,,
+2,Channel cross variants,"NQ, ES",R058,,
+2,Volatility squeeze breakout,"NQ, ES",R059,,
+2,Channel breakout with an oscillator gate,NQ,R060,,
+2,Short-lookback channel breakout,"NQ, ES",R061,,
+2,Trend entries only in a quiet market,"NQ, ES, YM, RTY",R062,,
+2,Session and side filter on a fast scalp,NQ,R063,,
+2,"In-house trend indicator, long",NQ,R064,,
+2,Tape-flow cycle as a clock for index futures,"ES, NQ, SPY, QQQ",R065,,
+2,Oscillator curl with a trend gate,ES,R066,,
+2,Retest of the prior value area,"ES, NQ, RTY, YM",R067,,
+2,Pullback rule with a chop filter,NQ,R068,,
+1,1-2 ATR fade zone on other futures,"NQ, ES, RTY, YM, GC, CL",L0318,costs eat the edge,
+1,1-ATR band rules on 30-second bars,"NQ, ES",L0038,costs eat the edge,example chart
+1,13 / 50 RMA crossover on twice the chart timeframe,NQ,L0296,costs eat the edge,example chart
+1,18:00 Globex reopen gap fade,"NQ, ES, RTY, YM",L0059,depends on a few outlier days,example chart
+1,30-minute opening-drive wick pullback,"NQ, MNQ, ES",R069,did not hold out of sample,
+1,"30-second persistence fade rule (setup on for 30 s, still on, candle turn)","NQ, MNQ, MES, M2K",L0039,did not hold out of sample,
+1,A retired level-based short rule inverted to longs at support levels,"NQ, ES",L0273,did not hold out of sample,example chart
+1,"Another trader's simple system: opening-bar break, EMAs, CVD","NQ, ES, YM, RTY",R070,costs eat the edge,
+1,"Big SPY buy flow on a down day, long the next day","ES, SPY",L0239,depends on a few outlier days,example chart
+1,Bracket grid for a volume-pace fade rule,"MNQ, MES",L0253,costs eat the edge,example chart
+1,Breakdown short under the EMA,"NQ, MNQ",L0023,one market regime only,curve
+1,Candle-turn entry timing for fade signals,"NQ, MNQ, MES, M2K",L0139,costs eat the edge,example chart
+1,"Classic flow divergence (price lower low, flow higher low)","ES, NQ",L0212,did not hold out of sample,example chart
+1,"Classic indicator entries: Stochastic, MACD, VIDYA, TII","NQ, ES, YM, RTY",L0279,did not hold out of sample,example chart
+1,Consolidation and run-speed filters on a volume-pace fade rule,"NQ, MNQ",L0164,did not hold out of sample,example chart
+1,Counter-flow trades (fading mature flow states and crosses),"ES, NQ",L0214,one market regime only,
+1,Delta-led continuation after absorption,"MNQ, NQ, ES, RTY",L0191,costs eat the edge,example chart
+1,Disagree: trade the flow when it opposes the price trend,"ES, NQ, SPY, QQQ, YM, RTY",L0215,one market regime only,curve
+1,Divergence-state gate and price-only no-chase gate,"NQ, ES, YM, RTY",L0157,one market regime only,curve
+1,Double break of the 15-minute opening range,"NQ, ES",L0299,one market regime only,example chart
+1,EMA 5-minute NQ short,NQ,L0005,did not hold out of sample,
+1,ES box break as a signal for NQ's box (and the reverse),"NQ, ES",L0316,costs eat the edge,example chart
+1,ES recovered-breakdown long as an hourly binary,"ES, YM, RTY",L0083,did not hold out of sample,example chart
+1,Exit matched to dip depth,"NQ, ES",L0240,one market regime only,example chart
+1,Fade a stretch back to the prior session close,"NQ, ES",L0029,one market regime only,example chart
+1,Fade exits: fast candle-against exit and average-line target,"MNQ, NQ",L0257,costs eat the edge,example chart
+1,Fade first touch of open plus/minus 1 daily ATR,"NQ, ES",L0031,did not hold out of sample,example chart
+1,Fading a bearish bar with a trailing runner,"RTY, ES, NQ, YM",R071,parent rule failed,
+1,Fading a wick scalp bot,"CL, ES, YM, GC, NQ, RTY",L0264,costs eat the edge,
+1,Fading the volume-weighted and exponential average cross family,"ES, NQ, RTY",L0265,costs eat the edge,example chart
+1,Fading the wick-reversal entry,"NQ, YM, RTY, ES",L0269,costs eat the edge,curve
+1,Failed breakout of a swing pivot (a taught price-action method),"NQ, ES",L0109,did not hold out of sample,example chart
+1,Failed hourly key bar stop-run scalp,"NQ, ES",L0127,one market regime only,example chart
+1,False-start reversal (flow signal),"NQ, ES",L0216,costs eat the edge,example chart
+1,Flow cross with volume skewed to one end,"ES, NQ, SPY",R072,parent rule failed,
+1,Flow Disagree: was the bot on a simulated account worse than the replay engine?,"NQ, QQQ",L0237,one market regime only,
+1,Flow false-start reversal,"NQ, ES",L0220,did not hold out of sample,example chart
+1,"Flow rules replayed after they were stopped (Disagree, QQQ-Leads, ignored flow signal)","NQ, QQQ, SPY",R073,one market regime only,
+1,"Follow every flow cross (long bull cross, flat bear cross)","ES, NQ, SPY",L0223,costs eat the edge,curve
+1,Futures-native flow state and trend-state signals,"NQ, ES",L0209,did not hold out of sample,
+1,Gap-down retest long (mirror),"ES, NQ",L0061,one market regime only,example chart
+1,Gap-up exhaustion fade,ES,L0062,one market regime only,example chart
+1,"Good fade periods, day stops, indicators as fade filters","NQ, MES, M2K",L0168,did not hold out of sample,
+1,High-volume-bar break entry,"NQ, YM, RTY",L0179,did not hold out of sample,example chart
+1,High-volume-node first-touch fade on today's profile,"NQ, ES",L0087,did not hold out of sample,example chart
+1,Ignored flow signal against the trend,"ES, NQ",R074,parent rule failed,
+1,Ignored flow signal with an oscillator gate,"NQ, ES",R075,parent rule failed,curve
+1,Ignored flow signal with the SPY-disagree gate,NQ,R076,one market regime only,
+1,"In-house trend indicator, 5-minute NQ long (earlier keeper)",NQ,L0001,one market regime only,
+1,Indicator zone plus a fresh flow bull cross,"ES, NQ",L0072,depends on a few outlier days,example chart
+1,"Inverse of a 5-minute levels rule, ES short leg",ES,L0270,one market regime only,
+1,Inverse of a level-based 2-minute RTY short,RTY,L0266,depends on a few outlier days,
+1,Inverse of a level-based 3-minute rule's ES long leg,ES,L0271,one market regime only,
+1,Inverse of a losing 1-minute Heikin-Ashi reversal rule,"ES, NQ",L0267,costs eat the edge,
+1,Inverse of an EMA bot's short side,"MES, M2K, MNQ, ES, RTY",L0268,costs eat the edge,
+1,Inverse of the losing February to August book,"NQ, ES",L0276,costs eat the edge,
+1,Inverse scan of losing strategy legs: rejected and watch-list legs,"RTY, YM, GC, NQ, NG, CL",R077,depends on a few outlier days,
+1,Inverse-needle sweep of failed strategies,"NQ, ES, YM",R078,costs eat the edge,
+1,Inverting the losing flow rules,NQ,R079,depends on a few outlier days,
+1,Inverting the signed tape flow book,"NQ, ES",L0272,depends on a few outlier days,
+1,Key bar at a level,"NQ, ES, YM, RTY, GC",L0078,costs eat the edge,curve
+1,Key-bar midpoint flip (NQ 15-minute),"NQ, ES, YM, RTY",L0119,did not hold out of sample,curve
+1,"Key-bar, pullback and retest entry family","NQ, ES, YM, RTY",L0112,costs eat the edge,curve
+1,Laguerre RSI curl dip into a wick-cluster zone,"NQ, ES, RTY, YM",L0073,depends on a few outlier days,example chart
+1,Laguerre-RSI multi-timeframe 3-minute ES short,"ES, RTY",L0009,costs eat the edge,curve
+1,"Level-1 book scalps (imbalance bursts, icebergs, sweeps)","NQ, ES",L0184,costs eat the edge,
+1,Level-rejection short on 2-minute NQ (simulated-account control),NQ,L0075,one market regime only,example chart
+1,Long after a flush into an average,"NQ, YM, ES, RTY",R080,parent rule failed,
+1,Long after an ignored bearish flow signal,"NQ, ES, YM, RTY, QQQ, SPY",R081,parent rule failed,
+1,"Losing-streak pause on the day-hold, the fade and trend rules","NQ, ES",R082,did not hold out of sample,
+1,Mechanical band fades and joins,"NQ, MNQ, ES",L0046,costs eat the edge,example chart
+1,"Mechanical band rules on ES, RTY and YM micros","ES, RTY, YM, NQ",L0047,costs eat the edge,
+1,Morning flow fade with a stop,"NQ, MNQ",R083,costs eat the edge,curve
+1,NQ against ES spread keyed on QQQ-minus-SPY flow,"NQ, ES, QQQ, SPY",R084,costs eat the edge,
+1,Opening-range break fade inside yesterday's range,"NQ, ES",L0303,one market regime only,example chart
+1,Order-book refill speed after a sweep,"NQ, ES",L0196,costs eat the edge,
+1,Overnight 0.5% drop bounce on index futures,"NQ, ES, YM, RTY, FDAX, FESX",L0034,depends on a few outlier days,example chart
+1,Overnight hold by the sign of the day's flow,"NQ, QQQ",R085,parent rule failed,
+1,Pre-open forecast of trend-group loss days,"NQ, ES",L0324,did not hold out of sample,
+1,Pullback bar inverted by a volume-profile level,"RTY, YM, NQ",R086,parent rule failed,
+1,Pullback bar with a break-even gate,"NQ, RTY, YM, ES",R087,parent rule failed,
+1,Pullback bar with a trailing runner,RTY,R088,parent rule failed,
+1,QQQ flow confirmation of SPY crosses and ignored signals,"NQ, ES, SPY, QQQ",R089,costs eat the edge,
+1,QQQ flow persistence and next-hour drift,"NQ, QQQ",R090,costs eat the edge,
+1,Real-time follow-through (trendiness) filter for fades,"NQ, MNQ",L0174,did not hold out of sample,example chart
+1,"Reconstructed tape-flow 15-minute bull cross, long ES",ES,L0228,depends on a few outlier days,example chart
+1,Reddit ETH 1-hour long-only trend system,ETH,L0310,one market regime only,example chart
+1,Regime gates on a 5-minute NQ trend long,NQ,L0148,one market regime only,example chart
+1,Rejection and Heikin-Ashi reversal entries at another trader's zones,"ES, NQ, RTY, YM",L0065,depends on a few outlier days,example chart
+1,Rejection wicks at yesterday's busiest price,"ES, NQ, RTY, YM",R091,parent rule failed,
+1,RTY 15-minute fade (lead from an inverse-rule sweep),"RTY, NQ, ES, YM",L0052,did not hold out of sample,
+1,"Second-entry tick-bar bot, every version","NQ, ES, RTY",L0144,costs eat the edge,example chart
+1,Short SPY 0DTE straddle on forecast-quiet days,SPY,L0315,costs eat the edge,
+1,Slope of the 2 ATR band as a fade filter (mechanical),"NQ, MES, M2K",L0171,did not hold out of sample,example chart
+1,Stretch-band continuation and breakout past 3 ATR,"NQ, ES",R092,costs eat the edge,
+1,Strong price snap on real ticks,NQ,L0205,costs eat the edge,example chart
+1,"The 2024 zone bot on generated and authored zones, all symbols","ES, NQ, RTY, YM",L0080,one market regime only,
+1,The ignored flow signal (price ignores a bearish flow cycle),"ES, NQ",R093,costs eat the edge,curve
+1,Three cross-symbol entries,"NQ, ES, RTY",L0006,did not hold out of sample,curve
+1,Time-of-day filters as an edge source,,L0149,did not hold out of sample,
+1,Trimming entry types on a levels rule,"ES, NQ",R094,parent rule failed,
+1,"Value migration at 11:00, long NQ",NQ,L0095,one market regime only,example chart
+1,Volume pace as an entry trigger or filter,"NQ, MNQ",L0207,costs eat the edge,example chart
+1,Volume-pace fade,NQ,R095,no edge,
+1,VWMA slope gates on the bot entries,NQ,R096,depends on a few outlier days,
+1,"Weakening pushes (smaller, slower second leg)","NQ, ES",L0136,one market regime only,example chart
+1,Wick into a zone while two volume-weighted averages are stretched apart,"ES, NQ, RTY, YM",L0025,did not hold out of sample,example chart
+0,%R pullback-reclaim alert (a published alert),"ES, NQ",L0277,no edge,example chart
+0,'Already turned' gate before a fade,NQ,L0138,no edge,example chart
+0,'Flow leads price' long entry,"ES, NQ, SPY, QQQ",L0232,no edge,example chart
+0,'Initial move used up' and near-miss stop rules,"NQ, MES, M2K",L0251,no edge,example chart
+0,'Rush' (fast move) as an exit or entry signal,"NQ, MES, M2K",L0188,no edge,
+0,0DTE deep in-the-money option pressure residual,SPY,L0311,data or code error,
+0,15-minute level tags as size dials on automated strategies,NQ,L0097,no edge,
+0,15-minute regression-slope trend read as a gate on the bots,"NQ, ES",R097,no edge,
+0,15-minute wicked key bar: wick-midpoint retest,"NQ, ES, YM, RTY",L0122,no edge,example chart
+0,5-minute moving-average cross near VWAP entry,"NQ, ES",L0012,no edge,example chart
+0,60-minute time stop on trades that have not moved,NQ,R098,no edge,
+0,"A trading game's day-trader setups (opening range, VWAP) and a trend-day version","NQ, ES, YM, RTY",R099,no edge,
+0,After-hours fades versus regular hours at the same ATR,"NQ, MNQ",L0163,no edge,
+0,Aggressor-side signed SPY flow rebuild,"SPY, ES",L0210,no edge,
+0,Anchored VWAP as a magnet or support / resistance,"NQ, ES",L0098,no edge,example chart
+0,Anticipating the flow cross (fire early),NQ,L0211,no edge,example chart
+0,ATR 14 floor on the lit-30 fade and a volume-pace fade rule,"MNQ, NQ",L0162,no edge,example chart
+0,ATR stretch fade on US stocks,"US, STOCKS",L0319,no edge,
+0,ATR-scaled time cuts on mechanical fade and join lines,NQ,L0252,no edge,example chart
+0,Automated key-bar continuation scalp,"NQ, ES",L0123,no edge,example chart
+0,Automated market commentary as an ES signal,ES,L0154,no edge,
+0,Automatic trend lines and regression midlines,"NQ, ES",L0082,no edge,example chart
+0,Average cross in a quiet market,"NQ, ES",R100,no edge,
+0,Band fade with a candle-turns-against-me exit,"NQ, MNQ",L0040,no edge,curve
+0,Band lines as a ladder of levels,"NQ, ES",L0099,no edge,
+0,Band re-entry and wick-rejection fades,"NQ, ES",L0026,no edge,example chart
+0,Band scalps at volume-profile hot spots,NQ,L0100,no edge,example chart
+0,Bare retest-hold fade from a held extreme,"SPY, ES, NQ",L0070,data or code error,example chart
+0,"Battery of 15 scalp setup families, fixed ATR bracket",NQ,R101,no edge,
+0,Bearish ignored flow signal (short after an ignored bull cycle),SPY,R102,no edge,
+0,"Bearish key bar crossing down into a zone, short","ES, NQ, RTY, YM",L0060,data or code error,example chart
+0,"Bollinger (20, 2) mean reversion","NQ, ES",L0298,no edge,example chart
+0,Break-bar volume on the tight-range failed-breakout short,NQ,L0180,no edge,example chart
+0,Breakeven stop on runners and high-frequency rules,"NQ, ES, YM, RTY",R103,no edge,
+0,BTC multi-venue tape-flow fades,BTC,L0320,no edge,
+0,Bull / bear flag breakout above the peak,"NQ, ES",L0124,no edge,example chart
+0,Buy the gap-up (inverse of the gap fade),ES,L0263,no edge,example chart
+0,Buy-share band and raw-above-smoothed trigger on fades,"NQ, MNQ",L0189,no edge,example chart
+0,Cancel an armed fade after a run or with little room,"NQ, MES, M2K",L0041,no edge,example chart
+0,Cancelling limit orders unfilled after 15 seconds,"ES, NQ",L0241,no edge,
+0,Candle personality (path of the forming 3-minute bar),"NQ, ES",L0125,no edge,
+0,Channel state as a confirmation gate for other strategies,"NQ, ES",L0155,no edge,example chart
+0,"Classic entry canon (RSI2, Supertrend, MACD, ADX, NR7)","NQ, ES",L0004,no edge,
+0,"Classic indicator entries: Bollinger, RSI, SuperTrend","NQ, ES, YM, RTY",L0278,no edge,example chart
+0,Clean-touch EMA pullback (forum setup),"NQ, MNQ",L0020,no edge,example chart
+0,Close-bar tape flow as an overnight predictor,SPY,L0213,no edge,
+0,Combined SPY + QQQ tape flow series,"SPY, QQQ",R104,no edge,
+0,Compression age and NR7 as a volatility forecast,NQ,L0156,no edge,
+0,Context factors for the mechanical stretch scalp,"NQ, MNQ",L0027,no edge,
+0,Crabel opening-range breakout after narrow-range days,"NQ, ES",L0285,no edge,example chart
+0,Cumulative volume delta and price divergence,"NQ, MNQ",L0190,no edge,example chart
+0,Cycle Quality (fast/slow flow separation) entry filter,"SPY, QQQ, NQ, ES",R105,no edge,
+0,Daily profit locks and loss caps,NQ,R106,no edge,
+0,Dealer gamma (GEX) walls as targets and bounce points,"ES, NQ",R107,no edge,
+0,Decel gate on the ignored flow signal (bear cycle with net buying),"SPY, QQQ",R108,no edge,
+0,Delta-panel filters and early cut on opposing pace,"NQ, MNQ",L0192,no edge,
+0,Detecting a 'fade day' early,"NQ, M2K",L0165,no edge,
+0,Do the entry filters destroy value? (control vs filtered),NQ,L0146,no edge,
+0,Do wick-tip zones attract or reject price (event study),"NQ, ES",L0071,no edge,
+0,Doji candle traded in the direction of tape flow,"NQ, ES",L0115,no edge,example chart
+0,Door-slam chop entry as a mechanical rule,"NQ, MNQ",L0140,no edge,example chart
+0,"Double tops, triangles and head-and-shoulders","NQ, ES",L0126,no edge,example chart
+0,Edges of completed 15/30/60-minute bars as levels,"ES, NQ, RTY, YM",L0077,no edge,
+0,EMA 8/21 cross gated on low Choppiness,"NQ, ES, YM, RTY, CL",L0007,data or code error,curve
+0,EMA cross taken only outside the VWAP 1-sigma band,"NQ, ES, YM, RTY",L0152,data or code error,curve
+0,EMA21 key-bar pullback (wick required),"NQ, ES, YM, RTY",L0116,no edge,example chart
+0,End-of-day distance SPY verticals by slow / fast day,SPY,L0314,no edge,
+0,Enter now on a recent with-block instead of waiting,"NQ, MES, M2K",L0193,no edge,
+0,Entry census 2: the 38 never-tested bot entries,"NQ, ES, YM, RTY",R109,no edge,
+0,Entry-time cut-offs and equity-curve throttles,NQ,R110,no edge,
+0,ES regime label as a market-wide gate,"NQ, YM, RTY, ES",L0147,no edge,
+0,ES tick burst and sweep events,ES,L0176,no edge,
+0,Evening band scalps,"NQ, MNQ, ES",L0028,no edge,example chart
+0,Exit a fade after a big candle against it,"NQ, MES, M2K",L0254,no edge,example chart
+0,Exit after N closes through a volume-weighted average (trail),"NQ, ES",R111,no edge,
+0,Exit by swapping into the next strategy's signal,NQ,L0248,no edge,example chart
+0,"Exit grid on fixed fade entries (targets, trail, limit)","NQ, MNQ",L0255,no edge,example chart
+0,Exit if the next 5-second block is not with the trade,"NQ, MES, M2K, MNQ",L0256,no edge,example chart
+0,Fade back to the 1-minute VWMA from inside the 1 ATR band,"NQ, ES",L0030,no edge,example chart
+0,"Fade fire, then enter at the 2-ATR band (wait, wick)","MNQ, ES, RTY",L0055,no edge,example chart
+0,Fade rule after sell-off lows and in holiday sessions,MNQ,L0166,no edge,
+0,Fade the rejection of the 2 or 3 ATR band edge (no volume-pace condition),"NQ, MES, M2K",L0042,no edge,example chart
+0,Fade when the forming candle is against the fade,"NQ, MNQ",L0141,data or code error,example chart
+0,Fades inside versus past 1.5 ATR,"NQ, MES, M2K",L0043,no edge,example chart
+0,Fades right after a spike bar or a bar on its extreme,"NQ, MES, M2K",L0142,no edge,example chart
+0,Fades taken inside a trend leg,"NQ, MES, M2K",L0167,no edge,example chart
+0,Fading failed breakouts of standard levels,"NQ, ES",R112,no edge,
+0,"Fading low-volume, anti-trend and squeeze breakouts","NQ, ES",L0084,no edge,example chart
+0,Fading when the other side's pace is exhausted,"NQ, MNQ",L0194,no edge,example chart
+0,"Failed-breakout fades, overnight ranges, NQ-ES divergence","NQ, ES, MNQ",L0044,no edge,example chart
+0,Fair-value gaps sorted by how thin the volume is,"NQ, ES",L0085,no edge,example chart
+0,False-breakout fade of yesterday's and overnight highs/lows,"NQ, ES",L0086,no edge,example chart
+0,Far target with the runner rule as the main exit,"NQ, ES",R113,no edge,
+0,"Fast flow line slope, alone and multi-timeframe","ES, NQ",L0217,no edge,
+0,"Fast-snap rule, early version","NQ, ES",R114,no edge,
+0,Fifteen classic strategies on tick bars against minute bars,"NQ, ES",R115,no edge,
+0,Fifteen-minute versions of the entry set,"ES, NQ",R116,no edge,
+0,First break out of chop vs second move; low-pace joins,"NQ, MNQ",L0021,no edge,
+0,First day of the month long (Max Dama primer),"SPY, ES, NQ",L0300,no edge,example chart
+0,First fade signal versus same-direction repeats,"NQ, MNQ",L0045,no edge,example chart
+0,First half-hour predicts last half-hour (Gao et al.),"NQ, ES",L0286,no edge,example chart
+0,Fisher ACD opening range,"NQ, ES",L0287,no edge,example chart
+0,Five-indicator momentum stack (a posted QQQ options model),"NQ, ES",L0288,no edge,example chart
+0,Flow Capitulate (contrarian hold until the flow cross),NQ,L0218,no edge,example chart
+0,Flow Capitulate (contrarian long on a bear cross),NQ,L0219,no edge,example chart
+0,Flow Disagree (flow against the chart trend),"NQ, ES",L0235,data or code error,
+0,Flow Disagree (flow state against the chart),"NQ, ES, RTY",L0236,data or code error,
+0,Flow leads price: long on bullish flow with flat price,"NQ, ES, SPY, QQQ",L0233,no edge,example chart
+0,"Flow rules (ignored flow signal, QLead, Disagree) on the faithful rebuild","NQ, ES, QQQ",R117,data or code error,curve
+0,"Flow strategy family, first clean causal run",NQ,R118,data or code error,
+0,"Flow-cycle timing on reconstructed SPY flow, five years","ES, NQ",L0221,no edge,example chart
+0,Flow-vs-price divergence band as a direction signal,SPY,L0222,no edge,
+0,Footprint absorption at a retested level,SPY,L0177,no edge,example chart
+0,Footprint bar-anatomy features,"SPY, ES",L0178,data or code error,
+0,Futures-native signed flow cycle,"ES, NQ",L0224,no edge,
+0,Gap-up fade and overnight aggressor flow,"NQ, ES",L0101,no edge,example chart
+0,Gold and crude: mirrors and recent-years-only screens,"GC, CL",R119,no edge,
+0,Golden-cross (SMA 50 / 200) trend gate,"NQ, ES",R120,no edge,
+0,Gradient-boosted model on chart action,"NQ, ES",L0322,no edge,
+0,Heikin-Ashi reversal entry,"ES, NQ",L0105,no edge,example chart
+0,Heikin-Ashi reversal gated by 1-minute against 15-minute average stretch,"NQ, ES",L0106,data or code error,example chart
+0,"Higher-timeframe key-bar levels: retest, stop run, pullback","NQ, ES",L0128,no edge,example chart
+0,Hold scalping entries until the tape flow turns,"NQ, ES, YM, RTY",L0244,no edge,example chart
+0,Hougaard school run,"NQ, ES",L0289,no edge,example chart
+0,Ignored flow signal on SPY flow: long when price ignores bearish flow,"NQ, ES, SPY",R121,data or code error,
+0,Immediate entry vs resting limit at the signal close,"NQ, ES, YM, RTY",L0245,no edge,
+0,In-bar rejection (flicker) entry,"NQ, ES, YM, RTY",L0181,no edge,example chart
+0,Index non-confirmation (NQ high unconfirmed by ES),"NQ, ES",L0129,no edge,example chart
+0,Indicator windows for the scalp bracket,NQ,L0158,no edge,
+0,Intra-bar wick hold long,"NQ, ES, YM, RTY",L0117,no edge,example chart
+0,Intrabar reversal key bar,"NQ, ES, RTY, YM",L0118,no edge,curve
+0,Invert a losing rule while another trade is on,"NQ, ES",L0274,no edge,
+0,"Join, fade or break-retest a squeeze candle","NQ, MNQ",L0182,data or code error,example chart
+0,Joins (and fades) beyond 2 and 3 ATR on a pace signal,"NQ, MES, M2K",L0195,no edge,example chart
+0,"Jump between pivot clusters (wick off one, target next)","NQ, ES, CL, GC",L0088,no edge,example chart
+0,Kaabar candlestick-pattern screen,NQ,L0280,no edge,example chart
+0,Keltner squeeze release breakout,"NQ, ES",L0013,no edge,example chart
+0,Key bar breaking a value-area boundary,"ES, NQ, RTY, YM",L0063,no edge,example chart
+0,Key bar touching a higher-timeframe price zone,"ES, NQ, RTY, YM",L0064,no edge,example chart
+0,Key-bar and wick entries at a flat channel,"NQ, ES",L0130,no edge,curve
+0,Key-bar entry confirmed on several timeframes,"NQ, ES, YM, RTY",L0110,no edge,curve
+0,Key-bar price levels as later support,"RTY, NQ, ES, YM",L0058,no edge,example chart
+0,Key-bar wick touching an EMA,"ES, NQ, RTY, YM",L0111,no edge,example chart
+0,Laguerre RSI curl with a volatility-compression veto,"NQ, ES, YM, RTY",L0159,data or code error,curve
+0,Laguerre RSI threshold-cross family,"NQ, ES, YM, RTY",L0008,no edge,curve
+0,Large resting orders (walls) in the 10-level book,"NQ, ES",L0183,no edge,example chart
+0,Larry Williams Oops gap reversal,"NQ, ES",L0290,no edge,example chart
+0,Late-morning flow magnitude as a volatility or size input,"NQ, SPY, QQQ",L0238,no edge,
+0,Level-entry 2-minute ES short: always-on instance against a switched one,ES,L0074,data or code error,
+0,Look above/below and fail at a daily level map,"NQ, ES",L0089,no edge,example chart
+0,"Magnet, snap and continuation by 1-minute average stretch","NQ, MNQ",L0032,no edge,
+0,Manual-tool trade management on coded pullback entries,NQ,L0131,no edge,example chart
+0,Market-profile day rules (80 % rule and others),"NQ, ES",L0090,no edge,example chart
+0,"Measured move (AB = CD) entry, target and filter","NQ, ES",R122,no edge,
+0,Mechanical 1-minute stretch scalp with 15-minute trend,"NQ, MNQ",L0033,no edge,example chart
+0,Mechanical fade after a small bar closing at the extreme,NQ,L0048,no edge,example chart
+0,"Mechanical pullback fade: pace, bounce, candle filters","NQ, MNQ",L0049,no edge,example chart
+0,"Mechanical wick / level / average-curl scalp, 0.7 ATR target",NQ,L0132,no edge,example chart
+0,Mid-bar key-bar entry with next-bar gate,"ES, NQ, RTY, YM",L0104,data or code error,example chart
+0,"Move starts, cumulative flow supports, enter","NQ, SPY, QQQ",R123,no edge,
+0,Moves in twos (second leg after a pullback),"NQ, ES",L0301,no edge,
+0,"Multi-timeframe curl (higher frame up, lower frame curls up)","ES, NQ, RTY, YM",L0002,no edge,example chart
+0,Multi-timeframe Laguerre momentum scalps,"ES, NQ, RTY, YM",L0107,no edge,example chart
+0,Narrow value-area gate on the EMA 8/21 cross,"NQ, ES, RTY, YM",L0076,data or code error,curve
+0,Night entries and overnight holds for the bot's rules,NQ,R124,no edge,
+0,O'Neil market timing on index futures,"QQQ, SPY, IWM, DIA, NQ",L0302,no edge,
+0,"Obvious levels menu (round numbers, prior day, swings)","NQ, ES",L0091,no edge,example chart
+0,One-bar entry lag as the cause of the flow rules' forward gap,NQ,L0225,no edge,
+0,Option premium flow as a flag on ignored flow signal trades,SPY,R125,no edge,
+0,Order block return-to-zone entry,"NQ, ES",L0092,no edge,example chart
+0,"Other divergences: oscillators, MA slope, flow lines","NQ, ES, YM, RTY",L0133,no edge,example chart
+0,Other ICT concepts tested mechanically,"NQ, ES",L0291,no edge,example chart
+0,Outcome-trained filter on a bot's fade entries,"MNQ, NQ",L0323,no edge,
+0,Overnight move confirmed by the first 15 minutes,"NQ, ES",L0304,no edge,
+0,Pace flip and tall flip as a reversal trigger,"NQ, MNQ",L0197,no edge,example chart
+0,Pace flip entry after a 3 ATR stretch ('stretch fade'),"NQ, MES, M2K",L0198,no edge,example chart
+0,Pace split (buy and sell volume pace) as a mechanical filter,"NQ, MNQ",L0199,no edge,
+0,Pace-block colour flips (red run then green),"NQ, MNQ",L0200,no edge,example chart
+0,Pace-burst reversal entry without a stretch band,NQ,L0201,no edge,example chart
+0,Pairwise alignment of fast (5-minute and under) signals,"NQ, ES",L0014,no edge,
+0,Parabolic SAR flip entry,"NQ, ES, YM, RTY",L0010,no edge,example chart
+0,Peak and trough slope lines of the share panel,NQ,L0202,no edge,
+0,Peak-giveback stop on the runners,"NQ, ES",R126,no edge,
+0,Pivot Boss floor pivots and Camarilla levels,"NQ, ES",L0305,no edge,example chart
+0,Plain fade on tick bars and other zone timeframes,"NQ, ES, YM, RTY, MES, M2K",L0050,no edge,example chart
+0,Premise-invalidation and divergence exits on trend rules,"NQ, ES",R127,no edge,
+0,Price vs cumulative-delta divergence as a fade read,"MNQ, NQ",L0203,no edge,example chart
+0,Price zone as a take-profit,NQ,L0242,no edge,example chart
+0,Prior leg reaching the 2 ATR band as a predictor,"NQ, ES, RTY, MES",L0051,no edge,
+0,"Prior-session volume-profile levels, first touch","NQ, ES",L0093,no edge,example chart
+0,"Probe, confirm, then scale in (replay-engine test)",NQ,L0246,no edge,curve
+0,Pullback join (trend-side mirror of a volume-pace fade rule),NQ,L0022,no edge,example chart
+0,Pyramid add with breakeven stop and ATR trail,NQ,R128,data or code error,
+0,"QLead: QQQ flow leading with SPY context, long only","NQ, QQQ, SPY",L0226,data or code error,example chart
+0,QQQ flow 2-min and 5-min alignment scalp,"NQ, QQQ",L0234,no edge,example chart
+0,QQQ relative volume over 1 as a gate on a volume-pace fade rule,"MNQ, NQ, QQQ",L0173,no edge,example chart
+0,Quiet-day forecast and trades built on it,"NQ, ES, SPY",L0169,no edge,
+0,Range-context gates and trap depth on failed breakouts,"NQ, ES",L0306,no edge,example chart
+0,Range-day fade of new session highs and lows (a price-action course manual),"NQ, ES",L0281,no edge,example chart
+0,Rapid-reversal fade on 3-minute bars,"NQ, ES",L0108,no edge,example chart
+0,Raschke 80-20 reversal,"NQ, ES",L0292,no edge,example chart
+0,Raschke Anti (3-10 oscillator hook),"NQ, ES",L0293,no edge,example chart
+0,Raschke Holy Grail pullback,"NQ, ES",L0294,no edge,example chart
+0,Real-time day-type gate on the mechanical stack,"MNQ, NQ",L0170,no edge,
+0,Recent 5-minute key bar as a direction gate,"NQ, ES",R129,no edge,
+0,Recent bullish flow cross as a filter on bot entries,"ES, NQ",L0227,no edge,example chart
+0,"Regression-channel fade to the midline, with chop filters","NQ, ES, YM, RTY",L0035,no edge,example chart
+0,Relative volume and volume-slope gates,"NQ, ES",R130,no edge,
+0,Relative volume gate,"NQ, MNQ",L0204,no edge,
+0,Replay of the 2024 versions of a zone bot,"NQ, ES, RTY, GC",L0079,no edge,
+0,Resting stop order at the outer band,"NQ, ES",L0015,no edge,example chart
+0,Reversal of the first move at the open (a price-action course manual),"NQ, ES",L0282,no edge,example chart
+0,Reversion inside a squeeze box,"NQ, MNQ",L0036,no edge,example chart
+0,Ride toward big resting orders far from the market,NQ,L0185,no edge,example chart
+0,Risk-reward limit walk-down on level entries,"NQ, ES, YM, RTY",L0243,no edge,curve
+0,"RTY / YM leading ES / NQ, or diverging and snapping back","RTY, YM, ES, NQ",L0321,no edge,
+0,Runner exit rules (22 rules) on trend hosts,"NQ, ES",R131,no edge,
+0,Scale-in on pace for a mechanical fade rule,"NQ, MES, M2K",L0258,no edge,
+0,Scale-in plans on the fade bots' rule,MNQ,L0259,no edge,
+0,Scale-out partial exits on the runners,"NQ, MNQ",R132,no edge,
+0,"Scale-out, runner and break-even on the 2024 bot versions",NQ,L0247,no edge,example chart
+0,"Scratch if under water at 90 seconds, applied to automated rules",NQ,R133,no edge,
+0,Second rejection or double top at the 2 ATR band,"NQ, ES",L0134,no edge,example chart
+0,Second-entry pullbacks at the 21 EMA (a price-action course manual),"NQ, ES, YM, RTY",L0283,no edge,curve
+0,Seventeen runner exit rules against a wide bracket,NQ,R134,no edge,
+0,"Shelf life of a fade signal, and what invalidates it","NQ, MES, M2K",L0053,no edge,
+0,Short on a close down through a zone,"NQ, ES, RTY, YM",L0066,no edge,example chart
+0,"Short VIX futures in contango, hedged with ES","VX, ES",L0317,no edge,
+0,Signal-bar volume above its 20-bar average,"NQ, ES",L0186,data or code error,curve
+0,Signed 0DTE option premium flow as a predictor,"SPY, ES",L0312,data or code error,
+0,Skip late fades (candle already big the fade way),MNQ,L0145,no edge,example chart
+0,Skip or cap a fade when a line sits before the target,"NQ, MES, M2K",L0103,no edge,example chart
+0,"Slope continuation, slope rides and dip-onset entries","NQ, ES, YM, RTY",L0016,no edge,example chart
+0,SMC dealing-range composite,"NQ, ES, 6E",L0307,no edge,example chart
+0,SMT divergence between NQ and ES,"NQ, ES",L0102,no edge,example chart
+0,Snap-back join after a deep stretch,MNQ,L0056,no edge,example chart
+0,SPY 0DTE straddle after a deep squeeze,"SPY, NQ",L0313,no edge,example chart
+0,SPY BULL / BEAR / FLAT label as a long / short gate,"SPY, ES, NQ, YM",L0153,no edge,example chart
+0,SPY flow cycle as a clock for ES / NQ (long in bull cycles),"ES, NQ, SPY, QQQ",L0229,no edge,example chart
+0,Squeeze as a gate or size dial on rules that passed,NQ,L0160,no edge,example chart
+0,Stacked-averages cross long,"NQ, ES, YM, RTY",L0017,no edge,curve
+0,Stochastic pullback with SMA 20 / 50 trend,"NQ, ES",L0308,no edge,example chart
+0,Stop width on the ignored-signal flow entry,NQ,R135,no edge,
+0,Stop-and-reverse once after a stop-out,"NQ, ES",L0260,no edge,example chart
+0,Stops on the inverse of a slow loser,NQ,L0275,no edge,example chart
+0,Stretch bands as a filter on rule entries,"NQ, ES",R136,no edge,
+0,Stretch-band fade back to the volume-weighted average,"NQ, ES, YM, RTY",L0054,no edge,example chart
+0,Stretch-band tag as an overlay on every bot rule,NQ,R137,no edge,
+0,"Strong candle, top wick, pullback to the lower third","NQ, MNQ",L0135,no edge,example chart
+0,Strong-trend pullback into a higher-timeframe price zone,"NQ, ES",L0067,no edge,example chart
+0,Swing-frame range expansion breakout (forum setup),"NQ, MNQ",R138,no edge,
+0,Symmetric fade of a 2 ATR stretch from the 15-minute VWMA,"ES, NQ, RTY, YM",L0024,no edge,example chart
+0,Take a fade only when another bot agrees,"NQ, MNQ",L0175,data or code error,
+0,Tape delta and cumulative delta (CVD) as gate and as divergence signal,NQ,L0187,no edge,example chart
+0,Tape flow as an entry filter on a book of automated rules,"NQ, ES, SPY, QQQ",L0230,no edge,
+0,Tape flow at other times of day as a day-hold signal,"SPY, NQ, ES",R139,no edge,
+0,Tape-flow alignment as a tailwind filter on other entries,"NQ, ES",R140,no edge,
+0,The 2024 EMA key-bar bot recipe,"NQ, ES, RTY",L0120,no edge,example chart
+0,"The author's own EMA and Laguerre-RSI line, long rule on index futures","NQ, ES",L0309,no edge,example chart
+0,The moving 1-minute VWMA as a profit target,NQ,R141,no edge,
+0,"Time caps, clock cuts and giveback stops on long holds","NQ, ES",R142,no edge,
+0,Trading the stretch alert beep,NQ,L0037,no edge,example chart
+0,Trailing 'rider' exit against a fixed target,"NQ, MNQ",L0249,no edge,example chart
+0,Trend-side pullback scalps in sloped channels,"NQ, ES",L0018,no edge,example chart
+0,Trend-strength gate on key-bar fades,,L0150,no edge,
+0,Two-timeframe trend agreement plus bullish key-bar pullback,"ES, NQ, RTY, YM",L0113,no edge,example chart
+0,Value-area-high retest long,"ES, NQ, RTY, YM",L0068,no edge,example chart
+0,Variance-ratio switch between fade and trend strategies,"NQ, ES",L0172,no edge,
+0,Venue-D dark-sweep flow leg as its own predictor,SPY,L0231,no edge,
+0,Volume pace as a filter on mechanical entries,"NQ, MNQ",L0206,no edge,example chart
+0,Volume pace as an exit,"NQ, MNQ",L0261,no edge,example chart
+0,Volume Price Analysis daily bars,"NQ, ES",L0295,no edge,example chart
+0,Volume-pace logic as an exit on other strategies,"MNQ, NQ",L0262,no edge,example chart
+0,Volume-profile proximity filters on 181 strategies,"NQ, ES, YM, RTY",L0081,no edge,example chart
+0,Volume-weighted and exponential average cross entry family,"ES, NQ, RTY",L0003,no edge,example chart
+0,Volume-weighted average bounce after a fade completes,MNQ,L0057,no edge,example chart
+0,Volume-weighted average dip entry (1-minute dips into the 5-minute),"NQ, ES, YM, RTY",L0019,no edge,example chart
+0,Volume-weighted average slope as an oscillator or regime,NQ,L0161,no edge,
+0,Volume-weighted average slope entry,"ES, CL",L0011,no edge,example chart
+0,VWAP anchored at 5-minute key bars,"NQ, ES",L0094,no edge,example chart
+0,VWAP standard-deviation band location as a gate,"NQ, ES",R143,no edge,
+0,VWMA Tension multi-timeframe: breakout and early reversal,"NQ, ES",L0284,no edge,example chart
+0,Washout gate for the Laguerre-RSI curl,ES,L0151,data or code error,example chart
+0,Wick joins at 1.5 to 2 ATR and calm fades,"NQ, ES",L0137,no edge,example chart
+0,Wick or key-bar rejection out of a zone,"ES, NQ, RTY, YM",L0069,no edge,example chart
+0,Wick rejection after a multi-bar flush,"ES, NQ, RTY, YM",L0114,no edge,example chart
+0,"Wick through the 2 ATR band, mechanical","NQ, MNQ",L0143,no edge,example chart
+0,Wide stop with a reversal-bar cut on scalps,NQ,L0250,no edge,example chart
+0,Widen the bracket to make a losing leg invertible,ES,R144,no edge,
+0,Widening brackets to enlarge an invertible loss,"ES, YM",R145,no edge,
+0,Wipeout candle entry,"NQ, ES",L0121,no edge,example chart
+0,With-flow against against-flow split on rule trades,"NQ, SPY, QQQ",R146,no edge,
+0,Zone entries on correctly back-adjusted wick-cluster zones,"NQ, ES",L0096,no edge,curve
+0,Zone-fade exit decomposition and failed-aggression fades,"NQ, MNQ",L0208,no edge,
