@@ -16,6 +16,8 @@ The last column is the fairest comparison. It takes every stretch of the back-te
 
 The back-test figures in the tables leave out trades held across a weekday that is missing from the price data, winners and losers alike. This touched four rows, by 1 to 23 trades each.
 
+The stacked-averages rule with a second-market filter has a hole in its back-test: mid-March to mid-June 2026 is left out, because the NQ price data for those months was bad. The unfiltered stacked-averages rule includes most of those months, so the two rows cannot be compared directly.
+
 | Rule | Market | Research verdict | Back-test trades | Back-test wins | Back-test $ a trade | Forward trades | Forward wins | Forward $ a trade ± SE | Back-test stretches that did worse |
 |---|---|---|---|---|---|---|---|---|---|
 | Channel breakout with a prior-day filter | NQ | Passed | 1,956 | 40 % | +$160 | 37 | 32 % | +$59 ±569 | 23 % |

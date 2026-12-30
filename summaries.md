@@ -56,7 +56,7 @@ Level 4. NQ.
 Level 4. NQ.
 
 - **What looks good:** +$55 a trade, t 2.8, and all 13 nearby settings were positive too.
-- **What is weak:** ES and ten other markets fail. 2026 alone is 45 % of the profit.
+- **What is weak:** ES and ten other markets fail. 2026 alone is 36 % of the whole profit and 45 % of the profit since 2023.
 
 ## R009. Moving-average cross trend rule
 
@@ -77,7 +77,7 @@ Level 4. NQ.
 Level 4. NQ.
 
 - **What looks good:** +$124 a trade, t 2.3, better than all 20 random-entry runs, and forward results are ahead.
-- **What is weak:** Ten trades made 71 % of the profit.
+- **What is weak:** Ten trades made 71 % of the profit. The back-test also leaves out mid-March to mid-June 2026, because the NQ price data for those months was bad.
 
 ## R012. Morning flow fade
 

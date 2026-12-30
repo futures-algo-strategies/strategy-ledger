@@ -95,6 +95,18 @@ def test_impossible_fills_are_flagged():
     assert abs(r["fill_advantage"] - 6) < 0.01 and any("better than the bar closes" in f for f in flags)
 
 
+def test_too_few_matching_bars_are_flagged():
+    bars, none, _ = make()
+    r, flags = ct.check(none, bars, cost=1.0, draws=50)
+    assert r["random"]["loose"] == 0 and not any("fewer than five" in f for f in flags)
+    time = pd.date_range("2024-01-01", periods=300, freq="7min")            # 35 hours: no time of day comes round five times
+    px = 100 + np.cumsum(np.random.default_rng(3).normal(0, 1, 300))
+    a = np.arange(5, 285, 14)
+    t = pd.DataFrame({"entry_time": time[a], "exit_time": time[a + 3], "side": 1, "entry_price": px[a], "exit_price": px[a + 3]})
+    r, flags = ct.check(t, pd.DataFrame({"time": time, "close": px}), cost=0.1, draws=50)
+    assert r["random"]["loose"] == len(t) and any("fewer than five" in f for f in flags)
+
+
 def test_ten_lucky_days_are_flagged():
     rng = np.random.default_rng(8)
     d = pd.bdate_range("2022-01-03", periods=400)

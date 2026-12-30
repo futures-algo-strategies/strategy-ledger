@@ -159,7 +159,7 @@
 
 **Test.** Replay-engine runs with causal flow, 27 ES and NQ windows over five years, 23,391 trades across variants, $5 round-trip cost, with an inverse control.
 
-**Result.** The naive hold figure of +$77.2 a trade fell to +$4.22 gross and -$0.78 net (5,866 trades, day t +0.69). Every moving-average stop variant was worse (-$15.63 to -$18.69 net) and the inverse control also lost (-$21.75). NQ +$4.10 a trade against ES -$13.02; the earlier confirmation was one window.
+**Result.** The naive hold figure of +$77.2 a trade fell to +$4.22 gross and -$0.78 net (5,866 trades, day t +0.69). Every moving-average stop variant was worse (-$15.63 to -$18.69 net) and the inverse control also lost (-$21.75). NQ +$4.10 a trade against ES -$13.02; the earlier confirmation was one window. This is the same rule as L0220, tested in a separate campaign. Both entries show the same trade list on their boards, so count it once.
 
 **Verdict.** No edge: the signal and its inverse both lose, so the loss is friction and stop geometry, not direction.
 
@@ -229,7 +229,7 @@
 
 **Test.** In the replay engine with real stops and fills: 3 NQ windows, then 4 untouched windows, then all 27 ES and NQ contract windows over 5 years (6,224 trades); a grid of 7 secondary stops and a mirror-trade check.
 
-**Result.** A naive hold scored +$77.2 a trade, the replay engine +$19.4 in sample and +$37.3 on four untouched windows, but over all 27 windows it made -$0.6 a trade (NQ +$3.1, ES -$9.8): one window (+$155.8 a trade) had carried the result. All 7 secondary stops were worse because they pre-empted the time exit that earned the profit, and the mirror trade lost $19.7 a trade out of sample.
+**Result.** A naive hold scored +$77.2 a trade, the replay engine +$19.4 in sample and +$37.3 on four untouched windows, but over all 27 windows it made -$0.6 a trade (NQ +$3.1, ES -$9.8): one window (+$155.8 a trade) had carried the result. All 7 secondary stops were worse because they pre-empted the time exit that earned the profit, and the mirror trade lost $19.7 a trade out of sample. This is the same rule as L0216, tested in a separate campaign. Both entries show the same trade list on their boards, so count it once.
 
 **Verdict.** Closed; it fails cross-instrument replication.
 

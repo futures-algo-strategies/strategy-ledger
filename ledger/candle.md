@@ -613,7 +613,7 @@
 
 **Test.** Bar study and a replay-engine campaign with 20 seeds.
 
-**Result.** The key-bar breakout join loses $137 / $167 a trade on NQ; the wick-rejection fade equals random; the key-bar-only fade in the replay engine earned +$10 / +$17 in 2025-26 and beat 9 to 12 of 20 seeds.
+**Result.** The key-bar breakout join loses $137 / $167 a trade on NQ; the wick-rejection fade equals random; the key-bar-only fade in the replay engine looked good to 2024 but faded in 2025-26: +$10 a trade on 56 trades with the standard channel and -$5 on 80 trades with the shorter one, better than only 9 and 11 of 20 random seeds.
 
 **Verdict.** Closed; the plain close beyond the band is the only form that works.
 

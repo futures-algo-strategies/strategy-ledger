@@ -125,7 +125,8 @@ def random_entries(t, bars, percent=False, multiplier=1.0, draws=1000, seed=0, s
     """Replace each entry by a random bar at the same time of day in the same year; keep side and holding time.
 
     Everything is priced at bar closes, the real trades too, so a difference is about WHEN you traded, not about fills.
-    Returns the real mean, the mean of every random draw, and the bar index of each usable trade."""
+    Returns the real mean, the mean of every random draw, the bar index of each usable trade, and how many trades had fewer than
+    five other bars at their time of day in that year. Those are compared with bars from the whole file instead."""
     when, px = bars["time"].to_numpy(), bars["close"].to_numpy(float)
     i, j = _locate(t["entry_time"].to_numpy(), when, stamp), _locate(t["exit_time"].to_numpy(), when, stamp)
     usable = (i >= 0) & (j >= i)
@@ -143,16 +144,17 @@ def random_entries(t, bars, percent=False, multiplier=1.0, draws=1000, seed=0, s
     stamp_ = pd.DatetimeIndex(when)
     minute, year, day = stamp_.hour * 60 + stamp_.minute, stamp_.year.to_numpy(), stamp_.normalize().to_numpy()
     groups = pd.Series(np.arange(len(px))).groupby([year, np.asarray(minute)]).indices
-    rng, total, n = np.random.default_rng(seed), np.zeros(draws), 0
+    rng, total, n, loose = np.random.default_rng(seed), np.zeros(draws), 0, 0
     for a, h, s in zip(i[usable], hold[usable], side[usable]):
         pool = groups[(year[a], minute[a])]
         pool = pool[(pool + h < len(px)) & (day[pool] != day[a])]
         if len(pool) < 5:
             pool = np.arange(len(px) - h)
+            loose += 1
         pick = rng.choice(pool, draws)
         total += value(pick, pick + h, s)
         n += 1
-    return float(real.mean()), total / n, np.where(usable, i, -1)
+    return float(real.mean()), total / n, np.where(usable, i, -1), loose
 
 
 def check(trades, bars=None, cost=0.0, percent=False, multiplier=1.0, tried=1, draws=1000, seed=0, stamp="close"):
@@ -198,8 +200,10 @@ def check(trades, bars=None, cost=0.0, percent=False, multiplier=1.0, tried=1, d
 
     if bars is not None:
         b = load_bars(bars)
-        real, rand, idx = random_entries(t, b, percent, multiplier, draws, seed, stamp)
-        r["random"] = {"real_mean": real, "random_mean": float(rand.mean()), "beats": float((rand < real).mean()), "used": int((idx >= 0).sum())}
+        real, rand, idx, loose = random_entries(t, b, percent, multiplier, draws, seed, stamp)
+        r["random"] = {"real_mean": real, "random_mean": float(rand.mean()), "beats": float((rand < real).mean()), "used": int((idx >= 0).sum()), "loose": loose}
+        if loose:
+            flags.append(f"{loose} trades had fewer than five other bars at the same time of day in their year, so they were compared with bars from any time in the file. That makes the random test weaker.")
         if r["random"]["beats"] < 0.95:
             flags.append(f"Random entries do as well: the real ones beat {r['random']['beats']:.0%} of the random draws (95 % is the usual bar).")
         if r["random"]["used"] < len(t):
