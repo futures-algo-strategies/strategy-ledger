@@ -16,6 +16,7 @@ For charts, filters and profit curves, open the [live viewer](https://futures-al
 - [`ledger/`](ledger/): the 324 full entries for rejected ideas, by family.
 - [`summaries.md`](summaries.md): short notes on the ideas without a full entry.
 - [`zones.md`](zones.md): what a price zone is here and how it is built.
+- [`zentrend.md`](zentrend.md): ZenTrend, my open-source trend indicator, with the formula and what the tests found.
 - [`checker/`](checker/): a script that looks for common back-test mistakes in your own trade list.
 
 ## Why the 324 full entries were closed
@@ -91,7 +92,7 @@ Charts: 232 entries carry a small chart of the setup with the entry, the exit wh
 
 Strategies still in use: they appear in the ranking by general name with a short summary, and tests that would say much about them are left out.
 
-Files: [`index.html`](index.html) is a browsable viewer of everything here; [`RANKING.md`](RANKING.md) and [`ranking.csv`](ranking.csv) hold the ranking; [`summaries.md`](summaries.md) holds the short notes on ideas without a full entry; [`needs-development.md`](needs-development.md) lists promising ideas that are not proven, with what would settle each; [`zones.md`](zones.md) explains what a price zone is here and how it is built; [`what-survived.md`](what-survived.md) compares back-test and forward results; [`ledger.csv`](ledger.csv) and [`ledger/`](ledger/) hold the full entries; [`engine-cards.csv`](engine-cards.csv) holds the replay stats; [`charts/`](charts/) holds the chart images; [`checker/`](checker/), [`demos/`](demos/) and [`examples/`](examples/) hold the code.
+Files: [`index.html`](index.html) is a browsable viewer of everything here; [`RANKING.md`](RANKING.md) and [`ranking.csv`](ranking.csv) hold the ranking; [`summaries.md`](summaries.md) holds the short notes on ideas without a full entry; [`needs-development.md`](needs-development.md) lists promising ideas that are not proven, with what would settle each; [`zones.md`](zones.md) explains what a price zone is here and how it is built; [`zentrend.md`](zentrend.md) explains ZenTrend, my open-source trend indicator; [`what-survived.md`](what-survived.md) compares back-test and forward results; [`ledger.csv`](ledger.csv) and [`ledger/`](ledger/) hold the full entries; [`engine-cards.csv`](engine-cards.csv) holds the replay stats; [`charts/`](charts/) holds the chart images; [`checker/`](checker/), [`demos/`](demos/) and [`examples/`](examples/) hold the code.
 
 ## Caveats
 

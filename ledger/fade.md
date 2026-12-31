@@ -142,7 +142,9 @@
 
 ![Stretch scalp: fade the first 1-minute close that is 1 to 2 ATR from the average, with the 15-minute trend](../charts/L0033.svg)
 
-**Idea.** A fixed-rule stand-in for a discretionary scalp: fade the first 1-minute close that moves 1 to 2 ATR away from the 21-bar volume-weighted average, or join the first close 1.5 to 2 ATR away, only when the 15-minute trend sign agrees with the trade side. Target 0.7 ATR capped at 16 points, emergency stop 4 ATR, 180-second clock exit.
+**Idea.** A fixed-rule stand-in for a discretionary scalp: fade the first 1-minute close that moves 1 to 2 ATR away from the 21-bar volume-weighted average, or join the first close 1.5 to 2 ATR away, only when 15-minute ZenTrend (my open-source trend indicator) agrees with the trade side. Target 0.7 ATR capped at 16 points, emergency stop 4 ATR, 180-second clock exit.
+
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
 **Test.** NQ 1-minute bars with a 1-second tape for fills, modelled as one MNQ, 2023-01 to 2026-09-11, 902 sessions, against a no-trend baseline, a mirrored-side baseline and 20 random-time controls.
 

@@ -84,7 +84,9 @@
 
 ![Flow against trend: buy when tape flow turns up while the price trend is still down, exit when they agree](../charts/L0215.svg)
 
-**Idea.** Disagree: enter in the direction of the SPY or QQQ tape-flow oscillator only while it disagrees with an in-house trend indicator (a regression-slope read of price), and exit as soon as they agree.
+**Idea.** Disagree: enter in the direction of the SPY or QQQ tape-flow oscillator only while it disagrees with ZenTrend (my open-source trend indicator), and exit as soon as they agree.
+
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
 **Test.** Discovered on 42 sessions of June and July 2026, then a five-year back-test, platform replays on four windows, a causal grid on four indices and a 122-window run of the replay engine.
 

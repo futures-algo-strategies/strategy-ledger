@@ -63,7 +63,7 @@ level,name,market,entry,why,data
 2,Short-lookback channel breakout,"NQ, ES",R061,,
 2,Trend entries only in a quiet market,"NQ, ES, YM, RTY",R062,,
 2,Session and side filter on a fast scalp,NQ,R063,,
-2,"In-house trend indicator, long",NQ,R064,,
+2,"ZenTrend, long",NQ,R064,,
 2,Tape-flow cycle as a clock for index futures,"ES, NQ, SPY, QQQ",R065,,
 2,Oscillator curl with a trend gate,ES,R066,,
 2,Retest of the prior value area,"ES, NQ, RTY, YM",R067,,
@@ -116,7 +116,6 @@ level,name,market,entry,why,data
 1,Ignored flow signal against the trend,"ES, NQ",R074,parent rule failed,
 1,Ignored flow signal with an oscillator gate,"NQ, ES",R075,parent rule failed,curve
 1,Ignored flow signal with the SPY-disagree gate,NQ,R076,one market regime only,
-1,"In-house trend indicator, 5-minute NQ long (earlier keeper)",NQ,L0001,one market regime only,
 1,Indicator zone plus a fresh flow bull cross,"ES, NQ",L0072,depends on a few outlier days,example chart
 1,"Inverse of a 5-minute levels rule, ES short leg",ES,L0270,one market regime only,
 1,Inverse of a level-based 2-minute RTY short,RTY,L0266,depends on a few outlier days,
@@ -175,6 +174,7 @@ level,name,market,entry,why,data
 1,VWMA slope gates on the bot entries,NQ,R096,depends on a few outlier days,
 1,"Weakening pushes (smaller, slower second leg)","NQ, ES",L0136,one market regime only,example chart
 1,Wick into a zone while two volume-weighted averages are stretched apart,"ES, NQ, RTY, YM",L0025,did not hold out of sample,example chart
+1,"ZenTrend, 5-minute NQ long (earlier keeper)",NQ,L0001,one market regime only,
 0,%R pullback-reclaim alert (a published alert),"ES, NQ",L0277,no edge,example chart
 0,'Already turned' gate before a fade,NQ,L0138,no edge,example chart
 0,'Flow leads price' long entry,"ES, NQ, SPY, QQQ",L0232,no edge,example chart
@@ -182,8 +182,8 @@ level,name,market,entry,why,data
 0,'Rush' (fast move) as an exit or entry signal,"NQ, MES, M2K",L0188,no edge,
 0,0DTE deep in-the-money option pressure residual,SPY,L0311,data or code error,
 0,15-minute level tags as size dials on automated strategies,NQ,L0097,no edge,
-0,15-minute regression-slope trend read as a gate on the bots,"NQ, ES",R097,no edge,
 0,15-minute wicked key bar: wick-midpoint retest,"NQ, ES, YM, RTY",L0122,no edge,example chart
+0,15-minute ZenTrend as a gate on the bots,"NQ, ES",R097,no edge,
 0,5-minute moving-average cross near VWAP entry,"NQ, ES",L0012,no edge,example chart
 0,60-minute time stop on trades that have not moved,NQ,R098,no edge,
 0,"A trading game's day-trader setups (opening range, VWAP) and a trend-day version","NQ, ES, YM, RTY",R099,no edge,

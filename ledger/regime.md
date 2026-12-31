@@ -8,9 +8,11 @@
 
 **Idea.** Remove the entry filters from the bot's strategies because the unfiltered control copies appeared to earn more.
 
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
+
 **Test.** Four filtered-versus-control pairs from simulated-account trade records (89,313 rows), compared on common days and matched instruments.
 
-**Result.** The control copy won 2 of 4 pairs and the filtered copy the other 2. The headline gaps came from days the filtered copy was not running and from different instrument mixes. Only the pair built on an in-house trend indicator (a regression-slope read) on 5-minute NQ had a residual: rejected longs +$55.59 a trade (n 187, day-t +1.16).
+**Result.** The control copy won 2 of 4 pairs and the filtered copy the other 2. The headline gaps came from days the filtered copy was not running and from different instrument mixes. Only the pair built on ZenTrend (my open-source trend indicator) on 5-minute NQ had a residual: rejected longs +$55.59 a trade (n 187, day-t +1.16).
 
 **Verdict.** The general claim is not supported; the one residual is suggestive, not significant.
 
@@ -44,7 +46,9 @@
 
 ![Hurst gate: skip a trend long when the Hurst reading says the trend is already strong](../charts/L0148.svg)
 
-**Idea.** On a 5-minute NQ long taken from an in-house trend indicator (a regression-slope read), skip trades when the Hurst reading says strong trend (gate A), or trade only in high volatility (gate B).
+**Idea.** On a 5-minute NQ long taken from ZenTrend (my open-source trend indicator), skip trades when the Hurst reading says strong trend (gate A), or trade only in high volatility (gate B).
+
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
 **Test.** First found on 3,653 back-test trades 2019-2025; then retested in the replay engine on 1,676 signals from 2021-12 to 2026-08 with honest fills.
 
@@ -67,9 +71,11 @@
 
 **Idea.** Keep only the hours in which a strategy did well in sample.
 
-**Test.** Repeated across a key-bar study on an in-house trend indicator (a regression-slope read), a levels short on NQ, hour slices of a Heikin-Ashi reversal and regime cuts of a wick-wall rule.
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
-**Result.** Every hour pattern that looked good in sample inverted out of sample (the trend-indicator key-bar filter went from 57 % to 44 % wins).
+**Test.** Repeated across a key-bar study with ZenTrend (my open-source trend indicator), a levels short on NQ, hour slices of a Heikin-Ashi reversal and regime cuts of a wick-wall rule.
+
+**Result.** Every hour pattern that looked good in sample inverted out of sample (the ZenTrend key-bar filter went from 57 % to 44 % wins).
 
 **Verdict.** Hour slicing is where false edges are born; structural anchors survive and clocks do not.
 
@@ -210,7 +216,7 @@
 | Run | Market | Windows | Trades | Wins | Net P&L | $ a trade | Profit factor | Sharpe | Max drawdown | Avg win | Avg loss | Largest win | Largest loss | t |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ignored-signal flow entry (QQQ version), 5-minute bars (base rule) | NQ | 31 | 7,125 | 47 % | +$56,458 | +$8 | 1.03 | 0.31 | -$28,932 | +$506 | -$440 | +$14,291 | -$5,254 | +0.90 |
-| In-house trend-indicator long entry, 5-minute bars (base rule) | NQ | 31 | 2,859 | 43 % | -$15,144 | -$5 | 0.98 | -0.17 | -$24,630 | +$571 | -$441 | +$2,611 | -$1,969 | -0.48 |
+| ZenTrend long entry, 5-minute bars (base rule) | NQ | 31 | 2,859 | 43 % | -$15,144 | -$5 | 0.98 | -0.17 | -$24,630 | +$571 | -$441 | +$2,611 | -$1,969 | -0.48 |
 | Inverted wick-reversal entry, 2-minute bars (base rule) | NQ | 31 | 1,893 | 32 % | -$1,779 | -$1 | 0.99 | -0.05 | -$9,818 | +$322 | -$150 | +$1,806 | -$1,439 | -0.14 |
 | Laguerre RSI curl long with compression veto, 5-minute bars (base rule) | NQ | 31 | 4,468 | 42 % | +$146,567 | +$33 | 1.08 | 0.70 | -$39,361 | +$1,007 | -$668 | +$10,741 | -$6,269 | +2.00 |
 | Laguerre RSI curl long with compression veto, 5-minute bars (base rule) | ES | 31 | 4,491 | 40 % | +$62,063 | +$14 | 1.06 | 0.52 | -$30,761 | +$586 | -$363 | +$7,121 | -$2,741 | +1.48 |
@@ -339,7 +345,7 @@
 | Compression veto added to the level shorts | ES | 31 | 2,486 | 45 % | -$30,607 | -$12 | 0.88 | -0.93 | -$41,068 | +$209 | -$191 | +$884 | -$579 | -2.67 |
 | Compression veto added to the stacked-averages cross, fast bars | NQ | 31 | 3,652 | 44 % | +$245,125 | +$67 | 1.14 | 0.91 | -$32,815 | +$1,231 | -$832 | +$34,851 | -$6,084 | +2.60 |
 | Compression veto added to the stacked-averages cross, fast bars | ES | 31 | 3,824 | 40 % | +$50,005 | +$13 | 1.05 | 0.33 | -$29,263 | +$712 | -$461 | +$21,721 | -$3,929 | +0.94 |
-| Compression veto added to the trend-indicator long | NQ | 31 | 1,457 | 44 % | +$9,966 | +$7 | 1.03 | 0.16 | -$16,881 | +$554 | -$433 | +$2,611 | -$1,544 | +0.45 |
+| Compression veto added to the ZenTrend long | NQ | 31 | 1,457 | 44 % | +$9,966 | +$7 | 1.03 | 0.16 | -$16,881 | +$554 | -$433 | +$2,611 | -$1,544 | +0.45 |
 | Curl long with compression veto, crude oil | CL | 59 | 9,931 | 37 % | -$46,835 | -$5 | 0.97 | -0.24 | -$165,487 | +$492 | -$292 | +$18,096 | -$21,264 | -0.58 |
 | Curl long with veto, ES, matched-control rerun | ES | 31 | 4,491 | 40 % | +$62,063 | +$14 | 1.06 | 0.52 | -$30,761 | +$586 | -$363 | +$7,121 | -$2,741 | +1.48 |
 | Curl long with veto, NQ, matched-control rerun | NQ | 31 | 4,468 | 42 % | +$146,567 | +$33 | 1.08 | 0.70 | -$39,361 | +$1,007 | -$668 | +$10,741 | -$6,269 | +2.00 |
@@ -369,7 +375,7 @@
 | Laguerre RSI curl long, no veto, NQ and ES | NQ | 31 | 6,489 | 40 % | +$60,809 | +$9 | 1.02 | 0.24 | -$76,495 | +$1,022 | -$664 | +$10,741 | -$10,119 | +0.68 |
 | Laguerre RSI curl long, no veto, NQ and ES | ES | 31 | 6,611 | 38 % | +$24,526 | +$4 | 1.02 | 0.17 | -$32,144 | +$586 | -$360 | +$7,121 | -$6,129 | +0.50 |
 | Ignored-signal flow entry (QQQ version) unchanged, 5-minute bars (base rule) | NQ | 31 | 7,125 | 47 % | +$56,458 | +$8 | 1.03 | 0.31 | -$28,932 | +$506 | -$440 | +$14,291 | -$5,254 | +0.90 |
-| In-house trend-indicator long entry unchanged, 5-minute bars (base rule) | NQ | 31 | 2,859 | 43 % | -$15,144 | -$5 | 0.98 | -0.17 | -$24,630 | +$571 | -$441 | +$2,611 | -$1,969 | -0.48 |
+| ZenTrend long entry unchanged, 5-minute bars (base rule) | NQ | 31 | 2,859 | 43 % | -$15,144 | -$5 | 0.98 | -0.17 | -$24,630 | +$571 | -$441 | +$2,611 | -$1,969 | -0.48 |
 | Inverted wick-reversal entry unchanged, 2-minute bars (base rule) | NQ | 31 | 1,893 | 32 % | -$1,779 | -$1 | 0.99 | -0.05 | -$9,818 | +$322 | -$150 | +$1,806 | -$1,439 | -0.14 |
 | Short entries at price levels unchanged, 2-minute bars (base rule) | ES | 31 | 4,150 | 46 % | -$49,855 | -$12 | 0.89 | -1.17 | -$56,862 | +$211 | -$203 | +$884 | -$579 | -3.36 |
 | Exactly bracket-matched random long with veto, ES (control) | ES | 31 | 3,766 | 40 % | +$76,599 | +$20 | 1.09 | 0.64 | -$32,643 | +$642 | -$390 | +$7,021 | -$4,004 | +1.82 |

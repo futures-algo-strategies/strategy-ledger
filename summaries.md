@@ -453,7 +453,7 @@ Level 2. NQ.
 - **What looks good:** Removes a large share of the losing trades.
 - **What is weak:** What is left sits near zero. Cutting losers is not the same as having an edge.
 
-## R064. In-house trend indicator, long
+## R064. ZenTrend, long
 
 Level 2. NQ.
 
@@ -656,7 +656,7 @@ Level 1. NQ.
 
 - **Why it was closed:** The pattern described which moments had been picked, not something the market does. A few days made all of it.
 
-## R097. 15-minute regression-slope trend read as a gate on the bots
+## R097. 15-minute ZenTrend as a gate on the bots
 
 Level 0. NQ, ES.
 

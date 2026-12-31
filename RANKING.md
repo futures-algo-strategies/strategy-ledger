@@ -96,7 +96,7 @@ A level is a judgement on the evidence so far, not a forecast and not advice. Le
 | Short-lookback channel breakout | NQ, ES |  | R061 |
 | Trend entries only in a quiet market | NQ, ES, YM, RTY |  | R062 |
 | Session and side filter on a fast scalp | NQ |  | R063 |
-| In-house trend indicator, long | NQ |  | R064 |
+| ZenTrend, long | NQ |  | R064 |
 | Tape-flow cycle as a clock for index futures | ES, NQ, SPY, QQQ |  | R065 |
 | Oscillator curl with a trend gate | ES |  | R066 |
 | Retest of the prior value area | ES, NQ, RTY, YM |  | R067 |
@@ -154,7 +154,6 @@ A level is a judgement on the evidence so far, not a forecast and not advice. Le
 | Ignored flow signal against the trend | ES, NQ |  | R074 |
 | Ignored flow signal with an oscillator gate | NQ, ES | curve | R075 |
 | Ignored flow signal with the SPY-disagree gate | NQ |  | R076 |
-| In-house trend indicator, 5-minute NQ long (earlier keeper) | NQ |  | L0001 |
 | Indicator zone plus a fresh flow bull cross | ES, NQ | example chart | L0072 |
 | Inverse of a 5-minute levels rule, ES short leg | ES |  | L0270 |
 | Inverse of a level-based 2-minute RTY short | RTY |  | L0266 |
@@ -213,6 +212,7 @@ A level is a judgement on the evidence so far, not a forecast and not advice. Le
 | VWMA slope gates on the bot entries | NQ |  | R096 |
 | Weakening pushes (smaller, slower second leg) | NQ, ES | example chart | L0136 |
 | Wick into a zone while two volume-weighted averages are stretched apart | ES, NQ, RTY, YM | example chart | L0025 |
+| ZenTrend, 5-minute NQ long (earlier keeper) | NQ |  | L0001 |
 
 ## Level 0. Dead: no edge, or a data or code error
 
@@ -225,8 +225,8 @@ A level is a judgement on the evidence so far, not a forecast and not advice. Le
 | 'Rush' (fast move) as an exit or entry signal | NQ, MES, M2K |  | L0188 |
 | 0DTE deep in-the-money option pressure residual | SPY |  | L0311 |
 | 15-minute level tags as size dials on automated strategies | NQ |  | L0097 |
-| 15-minute regression-slope trend read as a gate on the bots | NQ, ES |  | R097 |
 | 15-minute wicked key bar: wick-midpoint retest | NQ, ES, YM, RTY | example chart | L0122 |
+| 15-minute ZenTrend as a gate on the bots | NQ, ES |  | R097 |
 | 5-minute moving-average cross near VWAP entry | NQ, ES | example chart | L0012 |
 | 60-minute time stop on trades that have not moved | NQ |  | R098 |
 | A trading game's day-trader setups (opening range, VWAP) and a trend-day version | NQ, ES, YM, RTY |  | R099 |

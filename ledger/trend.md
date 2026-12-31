@@ -2,11 +2,13 @@
 
 23 rejected ideas. Columns and units are explained in the README.
 
-## L0001 · In-house trend indicator, 5-minute NQ long (earlier keeper)
+## L0001 · ZenTrend, 5-minute NQ long (earlier keeper)
 
 *entry · NQ · 5-min · closed: one market regime only · 2026-07 · early quick simulation*
 
-**Idea.** An in-house trend indicator (a regression-slope read) used as a multi-day trend runner, long side on 5-minute NQ bars; it had been the rule the set of strategies kept.
+**Idea.** ZenTrend (my open-source trend indicator) used as a multi-day trend runner, long side on 5-minute NQ bars; it had been the rule the set of strategies kept.
+
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
 **Test.** Forward trades on a simulated account 2026-05-01 to 2026-07-21, taken from two sets of records.
 
@@ -20,11 +22,13 @@
 
 ![Multi-timeframe curl: buy when the 1-minute trend read dips and curls up under a bullish 3-minute read](../charts/L0002.svg)
 
-**Idea.** Long when the 3-minute reading of an in-house trend indicator (a regression-slope read) or of the Laguerre RSI is bullish and the 1-minute reading dips and curls back up; also with a 15-minute anchor.
+**Idea.** Long when the 3-minute reading of ZenTrend (my open-source trend indicator) or of the Laguerre RSI is bullish and the 1-minute reading dips and curls back up; also with a 15-minute anchor.
 
-**Test.** 2019-2026 on four symbols: about 470,000 trend-indicator signals and 300,000 Laguerre RSI signals, 17 variants, plus controls for the 15-minute version.
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
-**Result.** Trend-indicator variants win 49.3 to 50.6 % and Laguerre variants 48.1 to 49.4 %, with no gradient in strength or dip depth and a negative runner. With a 15-minute gate longs win 51.3 to 51.8 %, but always being long wins 51.2 %, so the curl adds 0.3 to 0.5 points.
+**Test.** 2019-2026 on four symbols: about 470,000 ZenTrend signals and 300,000 Laguerre RSI signals, 17 variants, plus controls for the 15-minute version.
+
+**Result.** ZenTrend variants win 49.3 to 50.6 % and Laguerre variants 48.1 to 49.4 %, with no gradient in strength or dip depth and a negative runner. With a 15-minute gate longs win 51.3 to 51.8 %, but always being long wins 51.2 %, so the curl adds 0.3 to 0.5 points.
 
 **Verdict.** Null for both indicators; the 15-minute version is index drift.
 

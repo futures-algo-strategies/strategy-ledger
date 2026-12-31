@@ -268,7 +268,9 @@
 
 ![Trend agreement plus key bar: buy a bullish key bar when two trend reads are both rising](../charts/L0113.svg)
 
-**Idea.** Long on a 3-minute bullish key bar when an in-house trend indicator (a regression-slope read) is rising on both the 3-minute and the 15-minute chart and the 3-minute reading is above the 15-minute one; equal 1.5 ATR stop and target.
+**Idea.** Long on a 3-minute bullish key bar when ZenTrend (my open-source trend indicator) is rising on both the 3-minute and the 15-minute chart and the 3-minute reading is above the 15-minute one; equal 1.5 ATR stop and target.
+
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
 **Test.** 35 or more variants over 6.5 years on four symbols with a 75/25 walk-forward.
 
@@ -701,11 +703,13 @@
 
 ![Oscillator divergence: sell when price makes a higher swing high and the oscillator does not](../charts/L0133.svg)
 
-**Idea.** Trade swing divergence between price and other indicators (Laguerre RSI, stochastic, MACD, the Klinger oscillator, on-balance volume, moving-average slope, hidden divergence, the slope of an in-house trend indicator (a regression-slope read) and the SPY/QQQ signed tape flow lines), or a new 20-bar high while the higher-timeframe slope falls.
+**Idea.** Trade swing divergence between price and other indicators (Laguerre RSI, stochastic, MACD, the Klinger oscillator, on-balance volume, moving-average slope, hidden divergence, the slope of ZenTrend (my open-source trend indicator) and the SPY/QQQ signed tape flow lines), or a new 20-bar high while the higher-timeframe slope falls.
+
+**ZenTrend.** It compares how fast a short and a longer regression line are moving. The script is open source. [How it is calculated](../zentrend.md)
 
 **Test.** 16 oscillator and slope cells plus 7 flow and trend-line cells on four index futures, train and test periods.
 
-**Result.** Laguerre RSI, stochastic and MACD were small positive in 2023+ and at or below zero in 2018-22; the falling-slope type was negative everywhere; Klinger, on-balance volume, slope swings and hidden divergence showed nothing. Divergence on the in-house trend indicator lost $13 (NQ) and $20 (ES) a trade and divergence on the fast flow line lost $42 and $67.
+**Result.** Laguerre RSI, stochastic and MACD were small positive in 2023+ and at or below zero in 2018-22; the falling-slope type was negative everywhere; Klinger, on-balance volume, slope swings and hidden divergence showed nothing. Divergence on ZenTrend lost $13 (NQ) and $20 (ES) a trade and divergence on the fast flow line lost $42 and $67.
 
 **Verdict.** Closed; none is adoptable.
 
